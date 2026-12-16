@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc">
+<title id="title">Kwon Taek Ju — Robotics, learning and control</title>
+<desc id="desc">A frost-blue contour field beside a personal introduction on a dark graphite surface.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#16212a"/><stop offset="1" stop-color="#0e171f"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#9de0fb" stop-opacity=".13"/><stop offset="1" stop-color="#9de0fb" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9de0fb" stroke-opacity=".06"/></pattern>
+<clipPath id="clip"><rect width="1200" height="370" rx="25"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="370" fill="url(#bg)"/><rect x="590" width="610" height="370" fill="url(#grid)"/><ellipse cx="940" cy="180" rx="330" ry="280" fill="url(#glow)"/>
+<g stroke="#9de0fb" stroke-opacity=".18" fill="none">
+<ellipse cx="955" cy="190" rx="106" ry="61" transform="rotate(-28 955 190)"/>
+<ellipse cx="955" cy="190" rx="135" ry="81" transform="rotate(-28 955 190)"/>
+<ellipse cx="955" cy="190" rx="164" ry="101" transform="rotate(-28 955 190)"/>
+<ellipse cx="955" cy="190" rx="193" ry="121" transform="rotate(-28 955 190)"/>
+<ellipse cx="955" cy="190" rx="222" ry="141" transform="rotate(-28 955 190)"/>
+<ellipse cx="955" cy="190" rx="251" ry="161" transform="rotate(-28 955 190)"/>
+<ellipse cx="955" cy="190" rx="280" ry="181" transform="rotate(-28 955 190)"/>
+<ellipse cx="955" cy="190" rx="309" ry="201" transform="rotate(-28 955 190)"/>
+</g>
+<path d="M769 247Q821 112 952 166T1131 90" fill="none" stroke="#9de0fb" stroke-dasharray="4 7" stroke-opacity=".5"/>
+<g fill="#9de0fb"><circle cx="769" cy="247" r="5"/><circle cx="952" cy="166" r="5"/><circle cx="1131" cy="90" r="5"/></g>
+<rect x="54" y="46" width="36" height="36" rx="12" fill="#9de0fb"/><text x="63" y="71" font-family="Arial,sans-serif" font-size="26" fill="#0f2a3a">k.</text>
+<text x="105" y="69" fill="#9de0fb" font-family="Arial,sans-serif" font-size="11" letter-spacing="3">PERSONAL SPACE / ROBOTICS</text>
+<text x="52" y="180" fill="#eaf1f5" font-family="Arial,sans-serif" font-size="67" font-weight="300" letter-spacing="-3">Kwon Taek Ju<tspan fill="#9de0fb">.</tspan></text>
+<text x="56" y="225" fill="#8c99a3" font-family="Arial,sans-serif" font-size="19">Robotics, learning &amp; control</text>
+<rect x="55" y="273" width="100" height="32" rx="16" fill="#2b3741"/><text x="74" y="294" fill="#c4e7f5" font-family="Arial,sans-serif" font-size="11">Perception</text>
+<rect x="164" y="273" width="94" height="32" rx="16" fill="#2b3741"/><text x="186" y="294" fill="#c4e7f5" font-family="Arial,sans-serif" font-size="11">Learning</text>
+<rect x="267" y="273" width="87" height="32" rx="16" fill="#2b3741"/><text x="288" y="294" fill="#c4e7f5" font-family="Arial,sans-serif" font-size="11">Control</text>
+<text x="56" y="343" fill="#8c99a3" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">CBNUAI@CHUNGBUK.AC.KR</text>
+</g></svg>
