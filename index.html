@@ -14,7 +14,7 @@
     />
     <meta
       property="og:description"
-      content="관측에서 동작까지. 로봇이 세상을 이해하고 움직이게 하는 소프트웨어를 만듭니다."
+      content="로봇 학습 · 3D 인지 · 제어 | 학력 · 활동 · 수상 · 논문 · 기술 스택"
     />
     <meta
       property="og:image"
@@ -73,6 +73,11 @@
       <symbol id="i-book" viewBox="0 0 24 24">
         <path d="M5 3h14v18l-7-3-7 3V3Zm4 5h6m-6 4h6" />
       </symbol>
+      <symbol id="i-award" viewBox="0 0 24 24">
+        <path
+          d="M8 3h8v6a4 4 0 0 1-8 0V3Zm0 2H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4m-4 1v6m-4 2h8m-7-2h6"
+        />
+      </symbol>
       <symbol id="i-code" viewBox="0 0 24 24">
         <path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16" />
       </symbol>
@@ -126,6 +131,7 @@
       <nav class="main-nav" id="main-nav" aria-label="주 메뉴">
         <a href="#top" aria-current="location">Overview</a>
         <a href="#about">About</a>
+        <a href="#awards">Awards</a>
         <a href="#research">Publication</a>
         <a href="#toolkit">Toolkit</a>
         <a href="#contact"
@@ -197,6 +203,9 @@
       <a href="#about" aria-label="자기소개"
         ><svg aria-hidden="true" class="icon"><use href="#i-person" /></svg
       ></a>
+      <a href="#awards" aria-label="수상 내역"
+        ><svg aria-hidden="true" class="icon"><use href="#i-award" /></svg
+      ></a>
       <a href="#research" aria-label="논문"
         ><svg aria-hidden="true" class="icon"><use href="#i-book" /></svg
       ></a>
@@ -224,7 +233,7 @@
             <h1 id="page-title">Kwon Taek Ju<span>.</span></h1>
             <p class="page-subtitle">
               권택주
-              <span>로봇의 인지와 학습, 그리고 움직임을 연결합니다.</span>
+              <span>3D 인지 · 강화학습 제어 · 로봇 시스템</span>
             </p>
           </div>
           <a
@@ -461,11 +470,11 @@
               ></span>
               <div>
                 <p class="eyebrow" id="interest-kicker">PERCEPTION / 3D 인지</p>
-                <h3 id="interest-title">세상을 로봇의 좌표로.</h3>
-                <p id="interest-description">
-                  RGB-D와 영상에서 얻은 정보를 로봇이 이해할 수 있는 공간 정보로
-                  연결합니다.
-                </p>
+                <h3 id="interest-title">3D 공간 정보 변환</h3>
+                <ul id="interest-description" class="copy-list">
+                  <li>RGB-D · 영상 기반 공간 정보 인지</li>
+                  <li>로봇 좌표계로 관측 정보 변환</li>
+                </ul>
                 <div class="tag-row" id="interest-tags">
                   <span>RGB-D</span><span>OpenCV</span><span>TF2</span>
                 </div>
@@ -491,11 +500,11 @@
                 <p>Kwon Taek Ju</p>
               </div>
             </div>
-            <p class="profile-description">
-              강화학습 기반 제어, 3D 인지, 로봇 시스템을 연결합니다.
-              시뮬레이션에서 학습한 동작을 로봇이 이해하고 실행할 수 있는
-              소프트웨어로 만드는 데 관심이 있습니다.
-            </p>
+            <ul class="profile-description copy-list">
+              <li>강화학습 기반 제어 · 3D 인지</li>
+              <li>시뮬레이션 기반 로봇 동작 학습</li>
+              <li>학습 정책과 로봇 실행 소프트웨어 연결</li>
+            </ul>
             <div class="profile-school">
               <span class="detail-icon"
                 ><svg aria-hidden="true" class="icon"><use href="#i-cap" /></svg
@@ -508,7 +517,7 @@
             </div>
             <a class="button button-primary" href="#contact"
               ><svg aria-hidden="true" class="icon"><use href="#i-mail" /></svg
-              >이야기 나누기<svg aria-hidden="true" class="icon">
+              >이메일 연락<svg aria-hidden="true" class="icon">
                 <use href="#i-arrow" /></svg
             ></a>
           </aside>
@@ -554,9 +563,9 @@
         <div class="section-heading">
           <div>
             <p class="eyebrow">02 / BACKGROUND</p>
-            <h2 id="about-title">배우고, 함께 만드는 일.</h2>
+            <h2 id="about-title">학력 · 동아리 활동</h2>
           </div>
-          <p>로봇을 공부하고, 사람들과 아이디어를 나눕니다.</p>
+          <p>로보틱스 전공 · 커뮤니티 활동</p>
         </div>
         <div class="background-grid">
           <article class="panel background-card">
@@ -566,9 +575,7 @@
             </div>
             <p class="card-overline">충북대학교</p>
             <h3>지능로봇공학과</h3>
-            <p>
-              로봇의 학습과 인지, 제어를 연결하는 데 관심을 두고 공부합니다.
-            </p>
+            <p>관심 분야 · 로봇 학습, 3D 인지, 제어</p>
             <div class="card-bottom">
               <span class="status-dot"></span>학부 교육과정
             </div>
@@ -592,9 +599,53 @@
                 ><span>회장 활동</span>
               </div>
             </div>
-            <div class="card-bottom">아이디어를 나누고 함께 성장한 시간.</div>
+            <div class="card-bottom">아이디어 교류 · 협업 · 동아리 운영</div>
           </article>
         </div>
+      </section>
+
+      <section
+        id="awards"
+        class="content-section"
+        aria-labelledby="awards-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">03 / AWARDS</p>
+            <h2 id="awards-title">수상 내역</h2>
+          </div>
+          <span class="pill">Team award</span>
+        </div>
+        <article class="panel award-card" aria-labelledby="award-name">
+          <div class="award-mark" aria-hidden="true">
+            <svg class="icon"><use href="#i-award" /></svg><span>AWARD</span
+            ><strong>2026</strong>
+          </div>
+          <div class="award-content">
+            <div class="award-meta">
+              <span class="pill">장려상</span
+              ><time datetime="2026-11-25">2026.11.25</time>
+            </div>
+            <h3 id="award-name">충북인공지능산업협회장상</h3>
+            <p class="award-event">2026년 제5회 충북 ICT 성과보고회</p>
+            <ul class="copy-list award-facts">
+              <li>부문 · 지역대학 AI/ICT 우수 졸업작품</li>
+              <li>수상작 · Manipulator AMR 기반 스마트 팩토리 시스템</li>
+              <li>팀원 · 권택주 · 김사림 · 구자경</li>
+            </ul>
+            <a
+              class="text-link"
+              href="https://www.veritas-a.com/news/articleView.html?idxno=639884"
+              target="_blank"
+              rel="noopener noreferrer"
+              >수상 기사 보기 · 베리타스알파<svg
+                aria-hidden="true"
+                class="icon"
+              >
+                <use href="#i-arrow" /></svg
+            ></a>
+          </div>
+        </article>
       </section>
 
       <section
@@ -604,8 +655,8 @@
       >
         <div class="section-heading">
           <div>
-            <p class="eyebrow">03 / PUBLICATION</p>
-            <h2 id="research-title">연구를 기록합니다.</h2>
+            <p class="eyebrow">04 / PUBLICATION</p>
+            <h2 id="research-title">논문</h2>
           </div>
           <span class="pill">ICROS 2026</span>
         </div>
@@ -621,22 +672,24 @@
               ><span>권택주 · 박태형</span>
             </div>
             <h3>3차원 인식 기반 모바일 매니퓰레이터 및 자율 이동 시스템</h3>
-            <p class="paper-summary">
-              RGB-D 3차원 인지, CSRT 추적, IBVS 접근 보정을 통합하고 ROS Domain
-              Bridge로 리더·팔로워를 연결한 ROS 2 기반 모바일 매니퓰레이터
-              시스템입니다.
-            </p>
+            <ul class="paper-summary copy-list">
+              <li>RGB-D 3차원 인지 · CSRT 추적 · IBVS 접근 보정 통합</li>
+              <li>ROS Domain Bridge 기반 리더·팔로워 연결</li>
+              <li>ROS 2 기반 모바일 매니퓰레이터 및 자율 이동 시스템</li>
+            </ul>
             <details class="paper-details">
               <summary>
-                실험 결과와 한계 읽기<span aria-hidden="true">+</span>
+                실험 결과 · 한계<span aria-hidden="true">+</span>
               </summary>
               <div>
-                <p>
-                  Gazebo 20회 반복 실험에서 평균 파지 정확도 91.68%, 평균 추종
-                  간격 0.495 m를 기록했습니다. 모든 실험이 상태 로그의 DONE에
-                  도달했지만 팔로워 데크 안착 성공률은 0%로, 물리적 전달과 안착
-                  보정이 후속 과제입니다.
-                </p>
+                <ul class="copy-list">
+                  <li>실험 환경 · Gazebo 시뮬레이션, 20회 반복</li>
+                  <li>평균 파지 정확도 · 91.68%</li>
+                  <li>평균 리더·팔로워 추종 간격 · 0.495 m</li>
+                  <li>상태 로그 · 모든 실험에서 DONE 도달</li>
+                  <li>팔로워 데크 안착 성공률 · 0%</li>
+                  <li>후속 과제 · 물리적 전달 및 안착 보정</li>
+                </ul>
                 <p class="source-note">논문 본문 기반 요약 · 시뮬레이션 실험</p>
               </div>
             </details>
@@ -659,10 +712,10 @@
       >
         <div class="section-heading">
           <div>
-            <p class="eyebrow">04 / TOOLKIT</p>
-            <h2 id="toolkit-title">생각을 동작으로 만드는 도구.</h2>
+            <p class="eyebrow">05 / TOOLKIT</p>
+            <h2 id="toolkit-title">기술 스택</h2>
           </div>
-          <p>학습부터 인지, 제어, 로봇 인터페이스까지.</p>
+          <p>학습 · 인지 · 제어 · 로봇 인터페이스</p>
         </div>
         <div class="toolkit-grid">
           <article class="panel toolkit-card">
@@ -737,9 +790,9 @@
         aria-labelledby="contact-title"
       >
         <div>
-          <p class="eyebrow">05 / GET IN TOUCH</p>
-          <h2 id="contact-title">함께 이야기해요<span>.</span></h2>
-          <p>로봇, 연구, 새로운 아이디어에 관한 이야기를 기다립니다.</p>
+          <p class="eyebrow">06 / GET IN TOUCH</p>
+          <h2 id="contact-title">연락처<span>.</span></h2>
+          <p>로봇 · 연구 · 기술 교류</p>
         </div>
         <div class="contact-actions">
           <a

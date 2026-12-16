@@ -37,3 +37,16 @@ The Korean summary is based on the complete PDF, particularly sections 2–3 (sy
 The uploaded PDF stays outside the public website. The existing contact address remains the owner's requested `cbnuai@chungbuk.ac.kr`; contact details from the paper were not copied into the profile. Only the citation, short summary and owner-supplied DBpia link are published.
 
 Historical verification of the previous introduction dialog on 2026-10-17 (KST): **70 browser assertions passed** against the actual publication at 1440, 768, 390 and 320 px, plus an empty-publications fallback. Checks cover citation/summary fields, result and limitation wording, DBpia destination, source label, section numbering, existing contact email, light title weight, overflow, JavaScript errors and closing/focus restoration. Desktop and narrow-mobile screenshots were also inspected. Synthetic test content is absent from the website source.
+
+## Award
+
+The owner supplied the [Veritas Alpha article](https://www.veritas-a.com/news/articleView.html?idxno=639884), published on 2026-11-27. The article reports the event on 2026-11-25 at Cheongju Enford Hotel.
+
+- Event — 2026년 제5회 충북 ICT 성과보고회
+- Category — 지역대학 AI/ICT 우수 졸업작품
+- Award — 장려상, 충북인공지능산업협회장상
+- Work — Manipulator AMR 기반 스마트 팩토리 시스템
+- Team — 권택주, 김사림, 구자경
+- Attribution — team award, with no inferred individual leadership role
+
+The article also reports other teams receiving 최우수상 and 우수상. Those awards are not attributed to this profile. The award entry is separate from project listings and includes only award context and its source.
