@@ -1,6 +1,6 @@
 # Personal website
 
-The homepage is a static personal introduction for **권택주 / Kwon Taek Ju**. It presents research interests, education, club activity, the ICROS 2026 paper, tools and contact details. The homepage and profile README omit project listings, project metrics, the orbital repository explorer and digital-twin navigation.
+The homepage is a static personal introduction for **권택주 / Kwon Taek Ju**. It presents research interests, education, club activity, the 2026 Chungbuk ICT team award, the ICROS 2026 paper, tools and contact details. Descriptions use short bullet lists. The homepage and profile README omit project listings, project metrics, the orbital repository explorer and digital-twin navigation.
 
 ## Run locally
 
@@ -16,6 +16,7 @@ Open http://127.0.0.1:4177/. The same files work under the GitHub Pages project 
 
 - The biography, education and club details use the existing owner-supplied information in assets/knowledge/profile.mjs. Graduation status, dates and course names have not been inferred.
 - The paper citation and summary retain the previously reviewed full-text wording documented in [profile notes](profile.md). The expandable results keep the simulation context and the 0% follower-deck placement result.
+- The award entry cites the owner-supplied Veritas Alpha report. It records the team encouragement award and the issuer, with the event date separated from the article publication date. See [profile notes](profile.md#award).
 - The interest map is a conceptual illustration. It shows Perception, Learning and Control and is independent of project data.
 - Contact remains cbnuai@chungbuk.ac.kr.
 - There are no repository counts, progress indicators or invented performance metrics on the homepage.

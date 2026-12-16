@@ -81,25 +81,31 @@ new IntersectionObserver(([entry]) => {
 const interests = {
   perception: {
     kicker: "PERCEPTION / 3D 인지",
-    title: "세상을 로봇의 좌표로.",
-    description:
-      "RGB-D와 영상에서 얻은 정보를 로봇이 이해할 수 있는 공간 정보로 연결합니다.",
+    title: "3D 공간 정보 변환",
+    description: [
+      "RGB-D · 영상 기반 공간 정보 인지",
+      "로봇 좌표계로 관측 정보 변환",
+    ],
     tags: ["RGB-D", "OpenCV", "TF2"],
     icon: "i-scan",
   },
   learning: {
     kicker: "LEARNING / 강화학습",
-    title: "경험으로 배우는 움직임.",
-    description:
-      "시뮬레이션에서 동작을 학습하고, 학습한 정책을 로봇이 실행할 수 있는 소프트웨어로 연결하는 데 관심이 있습니다.",
+    title: "시뮬레이션 기반 정책 학습",
+    description: [
+      "시뮬레이션 기반 동작 학습",
+      "학습 정책과 로봇 실행 소프트웨어 연결",
+    ],
     tags: ["PyTorch", "PPO", "MuJoCo"],
     icon: "i-network",
   },
   control: {
     kicker: "CONTROL / 로봇 시스템",
-    title: "관측을 동작으로 연결하기.",
-    description:
-      "인지와 학습의 결과를 제어와 로봇 인터페이스로 연결합니다. 각 부분이 하나의 시스템으로 동작하도록 구성합니다.",
+    title: "제어 · 로봇 인터페이스 연결",
+    description: [
+      "인지 · 학습 결과와 제어 시스템 연결",
+      "ROS 2 기반 로봇 인터페이스 통합",
+    ],
     tags: ["ROS 2", "ros2_control", "C++ / Python"],
     icon: "i-control",
   },
@@ -116,8 +122,13 @@ function selectInterest(tab) {
     .setAttribute("aria-labelledby", tab.id);
   document.getElementById("interest-kicker").textContent = data.kicker;
   document.getElementById("interest-title").textContent = data.title;
-  document.getElementById("interest-description").textContent =
-    data.description;
+  document.getElementById("interest-description").replaceChildren(
+    ...data.description.map((text) => {
+      const item = document.createElement("li");
+      item.textContent = text;
+      return item;
+    }),
+  );
   document
     .querySelector("#interest-icon use")
     .setAttribute("href", "#" + data.icon);
@@ -173,7 +184,7 @@ document.addEventListener("click", (event) => {
 });
 matchMedia("(min-width: 961px)").addEventListener("change", () => closeMenu());
 
-const sectionIds = ["top", "about", "research", "toolkit", "contact"];
+const sectionIds = ["top", "about", "awards", "research", "toolkit", "contact"];
 const sections = sectionIds.map((id) => document.getElementById(id));
 let scrollPending = false;
 function updateNavigation() {
@@ -211,10 +222,9 @@ document.getElementById("copy-email").addEventListener("click", async () => {
   clearTimeout(copyTimer);
   try {
     await navigator.clipboard.writeText("cbnuai@chungbuk.ac.kr");
-    status.textContent = "이메일 주소를 복사했습니다.";
+    status.textContent = "이메일 주소 복사 완료";
   } catch {
-    status.textContent =
-      "복사가 지원되지 않습니다. 위 이메일 주소를 선택해 복사해 주세요.";
+    status.textContent = "자동 복사 미지원 · 이메일 주소 선택 후 직접 복사";
   }
   copyTimer = setTimeout(() => {
     status.textContent = "";
