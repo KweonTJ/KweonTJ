@@ -1,28 +1,27 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko" data-palette="frost">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#090f1b" />
+    <meta name="theme-color" content="#0e171f" />
     <meta
       name="description"
-      content="Kwon Taek Ju — robotics, learning, and control. Selected work in quadruped locomotion, mobile manipulation, perception, and robot integration."
+      content="권택주 · Kwon Taek Ju. 강화학습 기반 제어, 3D 인지, 로봇 시스템에 관심을 가진 로보틱스 엔지니어. 학력, 활동, 논문과 기술 스택을 소개합니다."
     />
     <meta
       property="og:title"
-      content="Kwon Taek Ju — Robotics, beyond the horizon"
+      content="권택주 · Kwon Taek Ju — Robotics, learning & control"
     />
     <meta
       property="og:description"
-      content="Learning-based controllers and perception systems for robots that move through the world."
+      content="관측에서 동작까지. 로봇이 세상을 이해하고 움직이게 하는 소프트웨어를 만듭니다."
     />
-    <meta property="og:image" content="./assets/landscape/profile-banner.png" />
-    <title>Kwon Taek Ju — Robotics, beyond the horizon</title>
-    <link
-      rel="icon"
-      href="./assets/landscape/favicon.svg"
-      type="image/svg+xml"
+    <meta
+      property="og:image"
+      content="https://kweontj.github.io/KweonTJ/assets/pinea/profile-banner.png"
     />
+    <title>권택주 · Kwon Taek Ju — Robotics, learning & control</title>
+    <link rel="icon" href="./assets/pinea/favicon.svg" type="image/svg+xml" />
     <link
       rel="preload"
       href="./assets/fonts/manrope-regular.woff2"
@@ -30,7 +29,6 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="./styles.css" />
     <link
       rel="preload"
       href="./assets/fonts/manrope-light.woff2"
@@ -38,680 +36,734 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="./assets/knowledge/graph.css" />
-    <link rel="stylesheet" href="./assets/knowledge/project-visit.css" />
-    <link rel="stylesheet" href="./assets/knowledge/introduce.css" />
+    <link rel="stylesheet" href="./assets/pinea/palettes.css" />
+    <link rel="stylesheet" href="./assets/pinea/profile.css" />
+    <script>
+      try {
+        const p = localStorage.getItem("ktj-palette");
+        if (["frost", "fairway", "canopy", "ember", "sand"].includes(p))
+          document.documentElement.dataset.palette = p;
+      } catch {}
+    </script>
     <script src="./script.js" defer></script>
-    <script type="module" src="./assets/knowledge/graph.mjs"></script>
-    <script type="module" src="./assets/knowledge/introduce.mjs"></script>
   </head>
   <body>
-    <a class="skip-link" href="#work">Skip to selected work</a>
+    <a class="skip-link" href="#main">본문으로 바로가기</a>
+    <svg
+      class="icon-defs"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M7 17 17 7M7 7h10v10" />
+      </symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24">
+        <rect x="4" y="4" width="6" height="6" rx="1.5" />
+        <rect x="14" y="4" width="6" height="6" rx="1.5" />
+        <rect x="4" y="14" width="6" height="6" rx="1.5" />
+        <rect x="14" y="14" width="6" height="6" rx="1.5" />
+      </symbol>
+      <symbol id="i-person" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="3.5" />
+        <path d="M5 21v-2a7 7 0 0 1 14 0v2" />
+      </symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24">
+        <path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6m4-2v8" />
+      </symbol>
+      <symbol id="i-book" viewBox="0 0 24 24">
+        <path d="M5 3h14v18l-7-3-7 3V3Zm4 5h6m-6 4h6" />
+      </symbol>
+      <symbol id="i-code" viewBox="0 0 24 24">
+        <path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="3" />
+        <path d="m4 7 8 6 8-6" />
+      </symbol>
+      <symbol id="i-scan" viewBox="0 0 24 24">
+        <path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5M2 12h20" />
+        <circle cx="12" cy="12" r="4" />
+      </symbol>
+      <symbol id="i-network" viewBox="0 0 24 24">
+        <circle cx="12" cy="5" r="3" />
+        <circle cx="5" cy="18" r="3" />
+        <circle cx="19" cy="18" r="3" />
+        <path d="m10.5 8-4 7m7-7 4 7M8 18h8" />
+      </symbol>
+      <symbol id="i-control" viewBox="0 0 24 24">
+        <path d="M5 3v6m0 5v7M12 3v11m0 5v2M19 3v2m0 5v11" />
+        <rect x="2" y="9" width="6" height="5" rx="1.5" />
+        <rect x="9" y="14" width="6" height="5" rx="1.5" />
+        <rect x="16" y="5" width="6" height="5" rx="1.5" />
+      </symbol>
+      <symbol id="i-users" viewBox="0 0 24 24">
+        <circle cx="9" cy="8" r="3" />
+        <path
+          d="M3 21v-2a6 6 0 0 1 12 0v2m1-16a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 5"
+        />
+      </symbol>
+      <symbol id="i-github" viewBox="0 0 24 24">
+        <path
+          d="M9 21v-4c-4 1-5-2-5-2m11 6v-4c0-1 0-2-1-2 4 0 6-2 6-5 0-2-1-3-1-3 0-1 0-2-1-3-2 0-4 2-4 2-2-1-4-1-6 0 0 0-2-2-4-2-1 1-1 2-1 3 0 0-1 1-1 3 0 3 2 5 6 5-1 0-1 1-1 2"
+        />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 7h16M4 12h16M4 17h16" />
+      </symbol>
+      <symbol id="i-motion" viewBox="0 0 24 24">
+        <path d="m10 5 9 7-9 7V5ZM4 5v14" />
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="9" y="9" width="11" height="12" rx="2" />
+        <path d="M15 9V3H3v12h6" />
+      </symbol>
+    </svg>
     <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Kwon Taek Ju, home"
-        >KTJ<span>.</span></a
+      <a class="brand" href="#top" aria-label="권택주, 처음으로"
+        ><span class="brand-mark">k.</span
+        ><span>KweonTJ<span class="brand-dot">.</span></span></a
       >
-      <nav aria-label="Main navigation">
-        <button
-          id="intro-open"
-          type="button"
-          aria-haspopup="dialog"
-          aria-controls="intro-dialog"
-        >
-          Introduce
-        </button>
-        <a href="./lab/" target="_blank" rel="noopener noreferrer">Lab ↗</a>
-        <a href="#work">Work <span>06</span></a
-        ><a href="#toolkit">Toolkit</a
-        ><a href="#contact"
+      <nav class="main-nav" id="main-nav" aria-label="주 메뉴">
+        <a href="#top" aria-current="location">Overview</a>
+        <a href="#about">About</a>
+        <a href="#research">Publication</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#contact"
           >Contact
-          <span aria-hidden="true"
-            ><svg
-              class="icon-arrow"
-              viewBox="0 0 12 12"
-              width="12"
-              height="12"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.2"
-              aria-hidden="true"
-            >
-              <path d="M2 10 10 2M2 2h8v8" /></svg></span
+          <svg aria-hidden="true" class="icon"><use href="#i-arrow" /></svg
         ></a>
       </nav>
-      <button
-        class="motion-button"
-        id="motion-toggle"
-        type="button"
-        aria-pressed="true"
-        aria-label="Toggle animated effects"
-      >
-        <span class="motion-light" aria-hidden="true"></span
-        ><span id="motion-label">Motion on</span>
-      </button>
-      <div class="reading-progress" aria-hidden="true"></div>
-    </header>
-    <dialog
-      id="intro-dialog"
-      class="intro-dialog"
-      aria-labelledby="intro-title"
-    >
-      <header class="intro-header">
-        <span>KTJ / INTRODUCE</span>
+      <div class="header-controls">
+        <fieldset class="palette-switcher">
+          <legend class="sr-only">색상 테마</legend>
+          <label title="Frost"
+            ><input type="radio" name="palette" value="frost" checked /><span
+              class="swatch swatch-frost"
+            ></span
+            ><span class="sr-only">Frost</span></label
+          >
+          <label title="Fairway"
+            ><input type="radio" name="palette" value="fairway" /><span
+              class="swatch swatch-fairway"
+            ></span
+            ><span class="sr-only">Fairway</span></label
+          >
+          <label title="Canopy"
+            ><input type="radio" name="palette" value="canopy" /><span
+              class="swatch swatch-canopy"
+            ></span
+            ><span class="sr-only">Canopy</span></label
+          >
+          <label title="Ember"
+            ><input type="radio" name="palette" value="ember" /><span
+              class="swatch swatch-ember"
+            ></span
+            ><span class="sr-only">Ember</span></label
+          >
+          <label title="Sand"
+            ><input type="radio" name="palette" value="sand" /><span
+              class="swatch swatch-sand"
+            ></span
+            ><span class="sr-only">Sand</span></label
+          >
+        </fieldset>
         <button
-          id="intro-close"
-          class="dialog-close"
+          class="icon-button motion-button"
+          id="motion-toggle"
           type="button"
-          aria-label="Close introduction"
-          autofocus
+          aria-pressed="false"
+          aria-label="애니메이션 켜기"
+          title="애니메이션 켜기"
         >
-          ×
+          <svg aria-hidden="true" class="icon"><use href="#i-motion" /></svg>
         </button>
-      </header>
-      <div id="intro-content"></div>
-    </dialog>
-    <main>
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="landscape" aria-hidden="true">
-          <img
-            class="scene-layer scene-sky"
-            src="./assets/landscape/sky.svg"
-            alt=""
-            width="1600"
-            height="1000"
-            data-depth="0.06"
-            fetchpriority="high"
-          />
-          <img
-            class="scene-layer"
-            src="./assets/landscape/far.svg"
-            alt=""
-            width="1600"
-            height="1000"
-            data-depth="0.14"
-          />
-          <img
-            class="scene-layer"
-            src="./assets/landscape/mid.svg"
-            alt=""
-            width="1600"
-            height="1000"
-            data-depth="0.23"
-          />
-          <img
-            class="scene-layer scene-front"
-            src="./assets/landscape/near.svg"
-            alt=""
-            width="1600"
-            height="1000"
-            data-depth="0.32"
-          />
-        </div>
-        <div class="hero-content container">
-          <p class="eyebrow hero-eyebrow">
-            <span class="tiny-line"></span> KWON TAEK JU / ROBOTICS ENGINEER
-          </p>
-          <h1 id="hero-title">
-            Robotics,<br />beyond the<br /><em>horizon.</em>
-          </h1>
-          <p class="hero-description">
-            Learning-based control. Perception that connects.<br />Building
-            robots that move through the world.
-          </p>
-          <a class="text-link hero-link" href="#work"
-            >Explore selected work
-            <span aria-hidden="true"
-              ><svg
-                class="icon-arrow"
-                viewBox="0 0 12 12"
-                width="12"
-                height="12"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.2"
-                aria-hidden="true"
-              >
-                <path d="M6 1v10M2 7l4 4 4-4" /></svg></span
-          ></a>
-        </div>
-        <div class="hero-bottom container">
-          <span
-            >CONTROL &nbsp; / &nbsp; LEARNING &nbsp; / &nbsp; PERCEPTION</span
-          ><a href="#work"
-            ><span class="scroll-line" aria-hidden="true"></span>SCROLL TO
-            EXPLORE</a
-          >
-        </div>
-        <div class="scene-note" aria-hidden="true">
-          <span>01 — THE HORIZON</span
-          ><span>FROM SIMULATION TO ROBOT SYSTEMS</span>
-        </div>
-      </section>
+        <button
+          class="icon-button menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="메뉴 열기"
+        >
+          <svg aria-hidden="true" class="icon"><use href="#i-menu" /></svg>
+        </button>
+      </div>
+    </header>
 
-      <section
-        class="work-section section-pad"
-        id="work"
-        aria-labelledby="work-title"
-      >
-        <div class="container">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">01 / KNOWLEDGE MAP</p>
-              <h2 id="work-title">
-                Connected ideas.<br /><em>Working systems.</em>
-              </h2>
-            </div>
-            <p class="section-intro">
-              Explore the themes behind my work. Choose a category to open its
-              connected projects without leaving this page.
-            </p>
-          </div>
-          <div class="category-map" aria-label="Research topic map">
-            <div class="category-map-top">
-              <span>KTJ / ORBITAL ATLAS</span
-              ><span id="category-summary">06 TOPICS / 02 TWINS</span>
-            </div>
-            <div class="category-stage" id="category-stage">
-              <svg class="solar-orbits" id="solar-orbits" aria-hidden="true">
-                <defs id="solar-defs"></defs>
-                <g id="solar-stars"></g>
-                <g id="solar-rings"></g>
-                <g id="solar-trails"></g>
-              </svg>
-              <span
-                class="solar-coordinate solar-coordinate-top"
-                aria-hidden="true"
-                >KTJ—06 / ORBITAL ATLAS</span
-              >
-              <span
-                class="solar-coordinate solar-coordinate-bottom"
-                aria-hidden="true"
-                >LEARNING / PERCEPTION / SYSTEMS</span
-              >
-              <a
-                class="map-origin"
-                href="https://github.com/KweonTJ"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open KweonTJ on GitHub"
-              >
-                <span class="origin-dot" aria-hidden="true"></span
-                ><span>KWEONTJ</span><small>OPEN MY GITHUB ↗</small>
-              </a>
-              <button
-                class="category-node category-learning"
-                type="button"
-                data-open-topic="learning"
-                style="--node-color: #e9a383"
-              >
-                <span class="category-dot" aria-hidden="true"></span
-                ><strong>Robot learning</strong
-                ><small>Policies &amp; behavior</small
-                ><span class="category-count">Explore projects ↗</span>
-              </button>
-              <button
-                class="category-node category-perception"
-                type="button"
-                data-open-topic="perception"
-                style="--node-color: #88c8bd"
-              >
-                <span class="category-dot" aria-hidden="true"></span
-                ><strong>Perception</strong><small>Vision &amp; mapping</small
-                ><span class="category-count">Explore projects ↗</span>
-              </button>
-              <button
-                class="category-node category-autonomy"
-                type="button"
-                data-open-topic="autonomy"
-                style="--node-color: #b4a4db"
-              >
-                <span class="category-dot" aria-hidden="true"></span
-                ><strong>Autonomy</strong
-                ><small>Navigation &amp; coordination</small
-                ><span class="category-count">Explore projects ↗</span>
-              </button>
-              <button
-                class="category-node category-systems"
-                type="button"
-                data-open-topic="systems"
-                style="--node-color: #89b7de"
-              >
-                <span class="category-dot" aria-hidden="true"></span
-                ><strong>Robot systems</strong
-                ><small>Control &amp; integration</small
-                ><span class="category-count">Explore projects ↗</span>
-              </button>
-              <button
-                class="category-node category-simulation"
-                type="button"
-                data-open-topic="simulation"
-                style="--node-color: #dcc58b"
-              >
-                <span class="category-dot" aria-hidden="true"></span
-                ><strong>Simulation &amp; twins</strong
-                ><small>Models &amp; environments</small
-                ><span class="category-count">Explore projects ↗</span>
-              </button>
-              <button
-                class="category-node category-foundations"
-                type="button"
-                data-open-topic="foundations"
-                style="--node-color: #aeb8c9"
-              >
-                <span class="category-dot" aria-hidden="true"></span
-                ><strong>ML &amp; foundations</strong
-                ><small>Algorithms &amp; experiments</small
-                ><span class="category-count">Explore projects ↗</span>
-              </button>
-              <a
-                class="category-node twin-node twin-shelf"
-                data-orbit-twin="shelf"
-                href="./simulator/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open Shelf Twin in a new tab"
-                style="--node-color: #78d6d3"
-                ><span class="category-dot" aria-hidden="true"></span
-                ><strong>Shelf Twin</strong
-                ><small>Interactive digital twin</small
-                ><span class="category-count">WEB · OPEN TWIN ↗</span></a
-              >
-              <a
-                class="category-node twin-node twin-mujoco"
-                data-orbit-twin="mujoco"
-                href="./lab/mujoco.html"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open OMX MuJoCo scenes and PC launch guide in a new tab"
-                style="--node-color: #d1a5e3"
-                ><span class="category-dot" aria-hidden="true"></span
-                ><strong>OMX MuJoCo</strong
-                ><small>Native simulation scenes</small
-                ><span class="category-count">DESKTOP · VIEW SCENES ↗</span></a
-              >
-            </div>
-            <div class="category-hint">
-              <p>
-                <span class="hint-dot" aria-hidden="true"></span>Choose a world.
-                Explore its projects.
-              </p>
-              <div class="orbit-controls">
-                <span id="orbit-status" role="status">ORBITAL MOTION</span
-                ><button
-                  id="orbit-toggle"
-                  type="button"
-                  aria-label="Pause orbital motion"
-                >
-                  Pause orbits <span aria-hidden="true">Ⅱ</span>
-                </button>
-              </div>
-            </div>
-          </div>
-          <noscript
-            ><p class="map-noscript">
-              The interactive map needs JavaScript.
-              <a
-                href="https://github.com/KweonTJ/KweonTJ/blob/main/docs/repositories.md"
-                >Browse the repository index ↗</a
-              >
-            </p></noscript
-          >
-          <dialog
-            id="project-dialog"
-            class="project-dialog"
-            aria-labelledby="dialog-title"
-            aria-describedby="dialog-help"
-          >
-            <header class="dialog-header">
-              <button
-                id="project-back"
-                class="project-return"
-                type="button"
-                hidden
-              >
-                ← Back to orbit
-              </button>
-              <div>
-                <p class="eyebrow">KNOWLEDGE MAP / PROJECT EXPLORER</p>
-                <h2 id="dialog-title">Connected projects</h2>
-              </div>
-              <button
-                id="dialog-close"
-                class="dialog-close"
-                type="button"
-                aria-label="Close project explorer"
-                autofocus
-              >
-                ×
-              </button>
-            </header>
-            <p id="dialog-help" class="dialog-help">
-              Explore this world’s project system. Hover to pause, then select a
-              planet to visit its project world.
-            </p>
-            <div
-              class="graph-filters"
-              id="graph-topics"
-              role="group"
-              aria-label="Filter by topic"
-            >
-              <button
-                id="graph-all-topics"
-                class="topic-filter"
-                type="button"
-                data-graph-topic=""
-                aria-pressed="false"
-              >
-                All topics
-              </button>
-            </div>
-            <div class="graph-toolbar">
-              <div
-                class="graph-scopes"
-                role="group"
-                aria-label="Repository scope"
-              >
-                <button
-                  type="button"
-                  data-graph-scope="featured"
-                  aria-pressed="false"
-                >
-                  Highlights</button
-                ><button
-                  type="button"
-                  data-graph-scope="all"
-                  aria-pressed="true"
-                >
-                  All work <span>32</span>
-                </button>
-              </div>
-              <label class="graph-search-label"
-                ><span class="sr-only">Search repositories</span
-                ><input
-                  id="graph-search"
-                  type="search"
-                  placeholder="Find a project…"
-                  autocomplete="off"
-              /></label>
-            </div>
-            <div class="knowledge-shell">
-              <div class="graph-workspace">
-                <div class="graph-status">
-                  <span id="graph-count">32 repositories</span
-                  ><span class="graph-legend"
-                    ><i></i> Topic <i></i> Project</span
-                  >
-                </div>
-                <div class="graph-stage">
-                  <svg
-                    id="knowledge-graph"
-                    class="knowledge-graph"
-                    role="group"
-                    aria-label="Connected project graph. Use arrow keys to move between nodes; Enter to select. Drag nodes to rearrange, drag the background to pan."
-                    hidden
-                  >
-                    <g id="graph-viewport"></g>
-                  </svg>
-                  <p id="graph-fallback" class="graph-fallback">
-                    Preparing connected projects…
-                  </p>
-                  <p id="graph-empty" class="graph-empty" hidden>
-                    No projects match this search. Try another term or topic.
-                  </p>
-                </div>
-                <p id="graph-mobile-hint" class="graph-mobile-hint" hidden>
-                  Choose a topic to unfold its projects.
-                </p>
-                <div class="graph-bottom">
-                  <span>Drag to arrange · Ctrl + scroll to zoom</span>
-                  <div
-                    class="graph-view-controls"
-                    role="group"
-                    aria-label="Graph view"
-                  >
-                    <button
-                      id="graph-orbit-toggle"
-                      class="graph-orbit-toggle"
-                      type="button"
-                      aria-label="Pause project orbits"
-                    >
-                      Pause orbits
-                    </button>
-                    <button
-                      id="graph-zoom-out"
-                      type="button"
-                      aria-label="Zoom out"
-                    >
-                      −</button
-                    ><button
-                      id="graph-zoom-in"
-                      type="button"
-                      aria-label="Zoom in"
-                    >
-                      +</button
-                    ><button id="graph-reset" type="button">Reset view</button>
-                  </div>
-                </div>
-              </div>
-              <aside
-                class="graph-detail"
-                id="graph-detail"
-                aria-labelledby="graph-detail-title"
-              >
-                <h3 id="graph-detail-title">Connected work</h3>
-              </aside>
-            </div>
-            <div class="dialog-footer">
-              <span id="graph-selection">All topics</span
-              ><span>ESC TO CLOSE</span>
-            </div>
-            <p
-              class="sr-only"
-              id="graph-announcement"
-              role="status"
-              aria-live="polite"
-              aria-atomic="true"
-            ></p>
-          </dialog>
-          <a
-            class="lab-callout"
-            href="./lab/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span class="lab-callout-orbit" aria-hidden="true"></span>
-            <span class="lab-callout-copy"
-              ><span class="eyebrow">INTERACTIVE / DIGITAL TWINS</span
-              ><strong>Choose your digital twin.</strong
-              ><span
-                >Explore the shelf twin in your browser or open the native
-                MuJoCo scenes on your PC.</span
-              ></span
-            >
-            <span class="lab-callout-action"
-              >Open lab
-              <svg
-                class="icon-arrow"
-                viewBox="0 0 12 12"
-                width="12"
-                height="12"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.2"
-                aria-hidden="true"
-              >
-                <path d="M2 10 10 2M2 2h8v8" /></svg
-            ></span>
-          </a>
-          <div class="work-footer">
-            <span>Explore the rest of the work.</span
-            ><a
-              class="text-link"
-              href="https://github.com/KweonTJ?tab=repositories"
-              target="_blank"
-              rel="noopener noreferrer"
-              >All repositories
-              <span aria-hidden="true"
-                ><svg
-                  class="icon-arrow"
-                  viewBox="0 0 12 12"
-                  width="12"
-                  height="12"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.2"
-                  aria-hidden="true"
-                >
-                  <path d="M2 10 10 2M2 2h8v8" /></svg></span
-            ></a>
-          </div>
-        </div>
-      </section>
-
-      <section
-        class="toolkit-section section-pad"
-        id="toolkit"
-        aria-labelledby="toolkit-title"
-      >
-        <div class="container toolkit-layout">
-          <div>
-            <p class="eyebrow">02 / TOOLKIT</p>
-            <h2 id="toolkit-title">Across the<br /><em>whole stack.</em></h2>
-            <p class="toolkit-intro">
-              From a policy in simulation to perception, control, and robot
-              interfaces.
-            </p>
-            <div
-              class="tool-icons"
-              aria-label="C++, Python, ROS 2, PyTorch, OpenCV and Docker"
-            >
-              <img
-                src="./assets/icons/cpp.svg"
-                alt="C++"
-                width="25"
-                height="25"
-              /><img
-                src="./assets/icons/python.svg"
-                alt="Python"
-                width="25"
-                height="25"
-              /><img
-                src="./assets/icons/ros.svg"
-                alt="ROS 2"
-                width="25"
-                height="25"
-              /><img
-                src="./assets/icons/pytorch.svg"
-                alt="PyTorch"
-                width="25"
-                height="25"
-              /><img
-                src="./assets/icons/opencv.svg"
-                alt="OpenCV"
-                width="25"
-                height="25"
-              /><img
-                src="./assets/icons/docker.svg"
-                alt="Docker"
-                width="25"
-                height="25"
-              />
-            </div>
-          </div>
-          <dl class="toolkit-list">
-            <div>
-              <dt><span>01</span>Development</dt>
-              <dd>C / C++ · Python · Linux · Git · Docker</dd>
-            </div>
-            <div>
-              <dt><span>02</span>Robot learning</dt>
-              <dd>PyTorch · PPO · Stable-Baselines3 · JAX / Brax</dd>
-            </div>
-            <div>
-              <dt><span>03</span>Control & perception</dt>
-              <dd>ROS 2 · ros2_control · TF2 · OpenCV · RGB-D</dd>
-            </div>
-            <div>
-              <dt><span>04</span>Simulation</dt>
-              <dd>Isaac Sim / Gym · MuJoCo / MJX · Gazebo</dd>
-            </div>
-            <div>
-              <dt><span>05</span>Hardware</dt>
-              <dd>Jetson · Raspberry Pi · Arduino · Dynamixel · CAN / UWB</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section
-        class="contact-section section-pad"
-        id="contact"
-        aria-labelledby="contact-title"
-      >
-        <div class="contact-orbit" aria-hidden="true"></div>
-        <div class="container contact-content">
-          <p class="eyebrow">03 / NEXT HORIZON</p>
-          <h2 id="contact-title">Let's build<br /><em>what moves.</em></h2>
-          <div class="email-line">
-            <a href="mailto:cbnuai@chungbuk.ac.kr"
-              >cbnuai@chungbuk.ac.kr
-              <span aria-hidden="true"
-                ><svg
-                  class="icon-arrow"
-                  viewBox="0 0 12 12"
-                  width="12"
-                  height="12"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.2"
-                  aria-hidden="true"
-                >
-                  <path d="M2 10 10 2M2 2h8v8" /></svg></span></a
-            ><button
-              id="copy-email"
-              type="button"
-              aria-label="Copy email address"
-            >
-              Copy email
-            </button>
-          </div>
-          <p class="copy-status" id="copy-status" aria-live="polite"></p>
-        </div>
-      </section>
-    </main>
-    <footer class="site-footer container">
-      <a href="#top" class="wordmark">KTJ<span>.</span></a
-      ><span>Kwon Taek Ju · Robotics, learning & control</span
-      ><a
+    <nav class="nav-rail" aria-label="빠른 탐색">
+      <a href="#top" aria-label="처음으로" aria-current="location"
+        ><svg aria-hidden="true" class="icon"><use href="#i-grid" /></svg
+      ></a>
+      <a href="#about" aria-label="자기소개"
+        ><svg aria-hidden="true" class="icon"><use href="#i-person" /></svg
+      ></a>
+      <a href="#research" aria-label="논문"
+        ><svg aria-hidden="true" class="icon"><use href="#i-book" /></svg
+      ></a>
+      <a href="#toolkit" aria-label="기술 스택"
+        ><svg aria-hidden="true" class="icon"><use href="#i-code" /></svg
+      ></a>
+      <a href="#contact" aria-label="연락처"
+        ><svg aria-hidden="true" class="icon"><use href="#i-mail" /></svg
+      ></a>
+      <span></span>
+      <a
         href="https://github.com/KweonTJ"
         target="_blank"
         rel="noopener noreferrer"
-        >GitHub
-        <svg
-          class="icon-arrow"
-          viewBox="0 0 12 12"
-          width="12"
-          height="12"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.2"
-          aria-hidden="true"
-        >
-          <path d="M2 10 10 2M2 2h8v8" /></svg></a
-      ><a href="#top"
-        >Back to top
-        <svg
-          class="icon-arrow"
-          viewBox="0 0 12 12"
-          width="12"
-          height="12"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.2"
-          aria-hidden="true"
-        >
-          <path d="M6 11V1M2 5l4-4 4 4" /></svg
+        aria-label="KweonTJ GitHub, 새 탭"
+        ><svg aria-hidden="true" class="icon"><use href="#i-github" /></svg
       ></a>
-    </footer>
+    </nav>
+
+    <main id="main" class="workspace">
+      <section id="top" class="overview" aria-labelledby="page-title">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">PERSONAL SPACE / ROBOTICS ENGINEER</p>
+            <h1 id="page-title">Kwon Taek Ju<span>.</span></h1>
+            <p class="page-subtitle">
+              권택주
+              <span>로봇의 인지와 학습, 그리고 움직임을 연결합니다.</span>
+            </p>
+          </div>
+          <a
+            class="button button-outline github-link"
+            href="https://github.com/KweonTJ"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg aria-hidden="true" class="icon"><use href="#i-github" /></svg
+            >GitHub<svg aria-hidden="true" class="icon">
+              <use href="#i-arrow" /></svg
+          ></a>
+        </div>
+
+        <div class="overview-grid">
+          <section class="landscape-panel" aria-labelledby="landscape-title">
+            <div class="landscape-top">
+              <span class="eyebrow">01 / RESEARCH INTERESTS</span
+              ><span class="diagram-label"
+                ><span class="status-dot"></span>Concept map</span
+              >
+            </div>
+            <h2 id="landscape-title">
+              From perception<br />to <span>motion.</span>
+            </h2>
+            <div class="terrain" aria-hidden="true">
+              <svg
+                class="contours"
+                viewBox="0 0 1000 600"
+                preserveAspectRatio="xMidYMid slice"
+              >
+                <defs>
+                  <radialGradient id="terrain-glow">
+                    <stop stop-color="currentColor" stop-opacity=".22" />
+                    <stop
+                      offset="1"
+                      stop-color="currentColor"
+                      stop-opacity="0"
+                    />
+                  </radialGradient>
+                  <pattern
+                    id="terrain-grid"
+                    width="30"
+                    height="30"
+                    patternUnits="userSpaceOnUse"
+                  >
+                    <path
+                      d="M30 0H0V30"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-opacity=".09"
+                    />
+                    <circle
+                      cx="0"
+                      cy="0"
+                      r="1.2"
+                      fill="currentColor"
+                      fill-opacity=".25"
+                    />
+                  </pattern>
+                </defs>
+                <rect width="1000" height="600" fill="url(#terrain-grid)" />
+                <ellipse
+                  cx="600"
+                  cy="260"
+                  rx="440"
+                  ry="400"
+                  fill="url(#terrain-glow)"
+                />
+                <g class="contour-lines" fill="none" stroke="currentColor">
+                  <polyline
+                    points="-30.0,135.8 -18.0,139.5 -6.0,143.1 6.0,146.6 18.0,150.0 30.0,153.3 42.0,156.5 54.0,159.4 66.0,162.1 78.0,164.6 90.0,166.9 102.0,168.8 114.0,170.5 126.0,171.8 138.0,172.8 150.0,173.4 162.0,173.6 174.0,173.5 186.0,172.9 198.0,172.0 210.0,170.6 222.0,168.8 234.0,166.6 246.0,163.9 258.0,160.8 270.0,157.2 282.0,153.2 294.0,148.7 306.0,143.8 318.0,138.4 330.0,132.6 342.0,126.4 354.0,119.7 366.0,112.6 378.0,105.1 390.0,97.2 402.0,89.0 414.0,80.5 426.0,71.7 438.0,62.6 450.0,53.4 462.0,44.0 474.0,34.6 486.0,25.1 498.0,15.7 510.0,6.5 522.0,-2.5 534.0,-11.2 546.0,-19.5 558.0,-27.3 570.0,-34.5 582.0,-41.2 594.0,-47.1 606.0,-52.2 618.0,-56.6 630.0,-60.0 642.0,-62.6 654.0,-64.3 666.0,-65.1 678.0,-65.0 690.0,-64.0 702.0,-62.2 714.0,-59.5 726.0,-56.2 738.0,-52.2 750.0,-47.6 762.0,-42.5 774.0,-36.9 786.0,-31.0 798.0,-24.8 810.0,-18.4 822.0,-11.9 834.0,-5.4 846.0,1.2 858.0,7.6 870.0,14.0 882.0,20.1 894.0,26.1 906.0,31.8 918.0,37.2 930.0,42.3 942.0,47.1 954.0,51.5 966.0,55.7 978.0,59.4 990.0,62.9 1002.0,66.0 1014.0,68.8 1026.0,71.2 1038.0,73.3 1050.0,75.2"
+                    stroke-opacity="0.090"
+                  />
+                  <polyline
+                    points="-30.0,161.4 -18.0,165.1 -6.0,168.7 6.0,172.3 18.0,175.7 30.0,178.9 42.0,182.0 54.0,184.8 66.0,187.4 78.0,189.8 90.0,191.9 102.0,193.7 114.0,195.1 126.0,196.3 138.0,197.1 150.0,197.5 162.0,197.5 174.0,197.1 186.0,196.4 198.0,195.2 210.0,193.6 222.0,191.5 234.0,189.1 246.0,186.2 258.0,182.8 270.0,179.0 282.0,174.8 294.0,170.1 306.0,165.0 318.0,159.5 330.0,153.5 342.0,147.1 354.0,140.3 366.0,133.1 378.0,125.6 390.0,117.6 402.0,109.4 414.0,100.8 426.0,92.0 438.0,83.0 450.0,73.8 462.0,64.5 474.0,55.1 486.0,45.8 498.0,36.5 510.0,27.4 522.0,18.6 534.0,10.1 546.0,1.9 558.0,-5.7 570.0,-12.7 582.0,-19.1 594.0,-24.8 606.0,-29.7 618.0,-33.8 630.0,-37.1 642.0,-39.4 654.0,-40.9 666.0,-41.4 678.0,-41.1 690.0,-39.9 702.0,-37.8 714.0,-35.0 726.0,-31.5 738.0,-27.3 750.0,-22.5 762.0,-17.3 774.0,-11.6 786.0,-5.6 798.0,0.7 810.0,7.2 822.0,13.7 834.0,20.3 846.0,26.8 858.0,33.3 870.0,39.6 882.0,45.7 894.0,51.5 906.0,57.1 918.0,62.4 930.0,67.4 942.0,72.0 954.0,76.3 966.0,80.3 978.0,83.9 990.0,87.1 1002.0,90.0 1014.0,92.6 1026.0,94.8 1038.0,96.7 1050.0,98.3"
+                    stroke-opacity="0.115"
+                  />
+                  <polyline
+                    points="-30.0,187.0 -18.0,190.8 -6.0,194.4 6.0,197.9 18.0,201.2 30.0,204.4 42.0,207.4 54.0,210.1 66.0,212.6 78.0,214.9 90.0,216.8 102.0,218.4 114.0,219.7 126.0,220.6 138.0,221.2 150.0,221.4 162.0,221.2 174.0,220.6 186.0,219.6 198.0,218.2 210.0,216.3 222.0,214.1 234.0,211.4 246.0,208.2 258.0,204.7 270.0,200.7 282.0,196.2 294.0,191.4 306.0,186.1 318.0,180.4 330.0,174.3 342.0,167.8 354.0,160.9 366.0,153.6 378.0,146.0 390.0,138.0 402.0,129.7 414.0,121.2 426.0,112.4 438.0,103.4 450.0,94.2 462.0,85.0 474.0,75.7 486.0,66.5 498.0,57.4 510.0,48.5 522.0,39.8 534.0,31.4 546.0,23.5 558.0,16.1 570.0,9.3 582.0,3.1 594.0,-2.4 606.0,-7.0 618.0,-10.9 630.0,-13.9 642.0,-16.0 654.0,-17.2 666.0,-17.6 678.0,-17.0 690.0,-15.6 702.0,-13.3 714.0,-10.3 726.0,-6.6 738.0,-2.3 750.0,2.6 762.0,8.0 774.0,13.8 786.0,19.9 798.0,26.3 810.0,32.8 822.0,39.4 834.0,46.0 846.0,52.5 858.0,58.9 870.0,65.1 882.0,71.2 894.0,76.9 906.0,82.4 918.0,87.6 930.0,92.4 942.0,96.9 954.0,101.0 966.0,104.8 978.0,108.2 990.0,111.2 1002.0,113.9 1014.0,116.2 1026.0,118.2 1038.0,119.9 1050.0,121.2"
+                    stroke-opacity="0.140"
+                  />
+                  <polyline
+                    points="-30.0,212.7 -18.0,216.4 -6.0,220.0 6.0,223.5 18.0,226.8 30.0,229.9 42.0,232.7 54.0,235.4 66.0,237.7 78.0,239.8 90.0,241.6 102.0,243.0 114.0,244.1 126.0,244.8 138.0,245.2 150.0,245.1 162.0,244.7 174.0,243.9 186.0,242.6 198.0,241.0 210.0,238.9 222.0,236.4 234.0,233.5 246.0,230.1 258.0,226.4 270.0,222.2 282.0,217.5 294.0,212.5 306.0,207.1 318.0,201.2 330.0,195.0 342.0,188.4 354.0,181.4 366.0,174.0 378.0,166.4 390.0,158.4 402.0,150.1 414.0,141.5 426.0,132.8 438.0,123.8 450.0,114.8 462.0,105.6 474.0,96.5 486.0,87.4 498.0,78.4 510.0,69.6 522.0,61.1 534.0,53.0 546.0,45.3 558.0,38.1 570.0,31.5 582.0,25.5 594.0,20.3 606.0,15.8 618.0,12.2 630.0,9.4 642.0,7.6 654.0,6.6 666.0,6.5 678.0,7.2 690.0,8.9 702.0,11.3 714.0,14.5 726.0,18.3 738.0,22.8 750.0,27.9 762.0,33.4 774.0,39.3 786.0,45.5 798.0,51.9 810.0,58.4 822.0,65.0 834.0,71.6 846.0,78.1 858.0,84.5 870.0,90.7 882.0,96.6 894.0,102.3 906.0,107.6 918.0,112.6 930.0,117.3 942.0,121.6 954.0,125.6 966.0,129.1 978.0,132.3 990.0,135.1 1002.0,137.6 1014.0,139.7 1026.0,141.4 1038.0,142.8 1050.0,143.9"
+                    stroke-opacity="0.165"
+                  />
+                  <polyline
+                    points="-30.0,238.4 -18.0,242.1 -6.0,245.6 6.0,249.0 18.0,252.3 30.0,255.2 42.0,258.0 54.0,260.5 66.0,262.7 78.0,264.6 90.0,266.2 102.0,267.4 114.0,268.3 126.0,268.8 138.0,269.0 150.0,268.7 162.0,268.0 174.0,267.0 186.0,265.5 198.0,263.6 210.0,261.3 222.0,258.6 234.0,255.4 246.0,251.9 258.0,247.9 270.0,243.5 282.0,238.7 294.0,233.5 306.0,227.9 318.0,222.0 330.0,215.6 342.0,208.9 354.0,201.8 366.0,194.4 378.0,186.7 390.0,178.7 402.0,170.4 414.0,161.9 426.0,153.2 438.0,144.3 450.0,135.4 462.0,126.3 474.0,117.3 486.0,108.3 498.0,99.5 510.0,90.9 522.0,82.6 534.0,74.7 546.0,67.2 558.0,60.2 570.0,53.8 582.0,48.1 594.0,43.1 606.0,38.9 618.0,35.5 630.0,33.0 642.0,31.3 654.0,30.5 666.0,30.7 678.0,31.6 690.0,33.5 702.0,36.1 714.0,39.4 726.0,43.4 738.0,48.1 750.0,53.2 762.0,58.8 774.0,64.8 786.0,71.1 798.0,77.5 810.0,84.1 822.0,90.7 834.0,97.2 846.0,103.7 858.0,110.0 870.0,116.1 882.0,121.9 894.0,127.5 906.0,132.7 918.0,137.6 930.0,142.1 942.0,146.2 954.0,149.9 966.0,153.3 978.0,156.2 990.0,158.8 1002.0,161.1 1014.0,162.9 1026.0,164.4 1038.0,165.6 1050.0,166.5"
+                    stroke-opacity="0.190"
+                  />
+                  <polyline
+                    points="-30.0,264.0 -18.0,267.7 -6.0,271.2 6.0,274.5 18.0,277.6 30.0,280.5 42.0,283.2 54.0,285.5 66.0,287.6 78.0,289.3 90.0,290.7 102.0,291.7 114.0,292.4 126.0,292.7 138.0,292.6 150.0,292.1 162.0,291.2 174.0,289.9 186.0,288.2 198.0,286.0 210.0,283.5 222.0,280.6 234.0,277.2 246.0,273.4 258.0,269.3 270.0,264.7 282.0,259.7 294.0,254.4 306.0,248.7 318.0,242.6 330.0,236.1 342.0,229.3 354.0,222.2 366.0,214.8 378.0,207.0 390.0,199.0 402.0,190.8 414.0,182.3 426.0,173.7 438.0,164.9 450.0,156.0 462.0,147.1 474.0,138.2 486.0,129.4 498.0,120.8 510.0,112.4 522.0,104.3 534.0,96.5 546.0,89.3 558.0,82.5 570.0,76.3 582.0,70.9 594.0,66.1 606.0,62.1 618.0,59.0 630.0,56.7 642.0,55.2 654.0,54.7 666.0,55.0 678.0,56.2 690.0,58.2 702.0,61.0 714.0,64.5 726.0,68.6 738.0,73.4 750.0,78.7 762.0,84.4 774.0,90.4 786.0,96.7 798.0,103.2 810.0,109.7 822.0,116.3 834.0,122.8 846.0,129.2 858.0,135.5 870.0,141.5 882.0,147.2 894.0,152.6 906.0,157.7 918.0,162.4 930.0,166.7 942.0,170.6 954.0,174.1 966.0,177.3 978.0,180.0 990.0,182.4 1002.0,184.4 1014.0,186.0 1026.0,187.3 1038.0,188.2 1050.0,188.8"
+                    stroke-opacity="0.090"
+                  />
+                  <polyline
+                    points="-30.0,289.6 -18.0,293.3 -6.0,296.7 6.0,299.9 18.0,303.0 30.0,305.7 42.0,308.2 54.0,310.4 66.0,312.3 78.0,313.8 90.0,315.0 102.0,315.8 114.0,316.3 126.0,316.3 138.0,316.0 150.0,315.3 162.0,314.2 174.0,312.6 186.0,310.7 198.0,308.3 210.0,305.5 222.0,302.4 234.0,298.8 246.0,294.8 258.0,290.5 270.0,285.8 282.0,280.6 294.0,275.2 306.0,269.3 318.0,263.1 330.0,256.6 342.0,249.8 354.0,242.6 366.0,235.1 378.0,227.4 390.0,219.4 402.0,211.2 414.0,202.8 426.0,194.2 438.0,185.5 450.0,176.8 462.0,168.0 474.0,159.3 486.0,150.7 498.0,142.2 510.0,134.0 522.0,126.1 534.0,118.6 546.0,111.5 558.0,105.0 570.0,99.1 582.0,93.8 594.0,89.3 606.0,85.6 618.0,82.6 630.0,80.6 642.0,79.3 654.0,79.0 666.0,79.5 678.0,80.9 690.0,83.1 702.0,86.0 714.0,89.7 726.0,94.0 738.0,98.8 750.0,104.2 762.0,109.9 774.0,116.0 786.0,122.3 798.0,128.8 810.0,135.4 822.0,141.9 834.0,148.4 846.0,154.7 858.0,160.9 870.0,166.7 882.0,172.3 894.0,177.6 906.0,182.5 918.0,187.0 930.0,191.1 942.0,194.9 954.0,198.2 966.0,201.1 978.0,203.6 990.0,205.7 1002.0,207.5 1014.0,208.9 1026.0,209.9 1038.0,210.6 1050.0,211.0"
+                    stroke-opacity="0.115"
+                  />
+                  <polyline
+                    points="-30.0,315.2 -18.0,318.8 -6.0,322.1 6.0,325.3 18.0,328.2 30.0,330.8 42.0,333.1 54.0,335.1 66.0,336.8 78.0,338.2 90.0,339.1 102.0,339.8 114.0,340.0 126.0,339.8 138.0,339.3 150.0,338.3 162.0,336.9 174.0,335.2 186.0,333.0 198.0,330.4 210.0,327.4 222.0,324.0 234.0,320.3 246.0,316.1 258.0,311.6 270.0,306.7 282.0,301.4 294.0,295.8 306.0,289.9 318.0,283.6 330.0,277.0 342.0,270.1 354.0,262.9 366.0,255.5 378.0,247.7 390.0,239.8 402.0,231.6 414.0,223.3 426.0,214.9 438.0,206.3 450.0,197.7 462.0,189.1 474.0,180.5 486.0,172.1 498.0,163.8 510.0,155.8 522.0,148.1 534.0,140.8 546.0,134.0 558.0,127.7 570.0,122.0 582.0,117.0 594.0,112.7 606.0,109.2 618.0,106.5 630.0,104.6 642.0,103.6 654.0,103.5 666.0,104.2 678.0,105.7 690.0,108.1 702.0,111.2 714.0,114.9 726.0,119.4 738.0,124.3 750.0,129.7 762.0,135.6 774.0,141.7 786.0,148.0 798.0,154.5 810.0,161.0 822.0,167.5 834.0,173.9 846.0,180.1 858.0,186.2 870.0,191.9 882.0,197.3 894.0,202.4 906.0,207.2 918.0,211.5 930.0,215.4 942.0,218.9 954.0,222.0 966.0,224.7 978.0,227.0 990.0,228.9 1002.0,230.4 1014.0,231.6 1026.0,232.4 1038.0,232.9 1050.0,233.1"
+                    stroke-opacity="0.140"
+                  />
+                  <polyline
+                    points="-30.0,340.8 -18.0,344.2 -6.0,347.5 6.0,350.5 18.0,353.3 30.0,355.7 42.0,357.9 54.0,359.7 66.0,361.2 78.0,362.4 90.0,363.1 102.0,363.5 114.0,363.5 126.0,363.1 138.0,362.3 150.0,361.1 162.0,359.5 174.0,357.5 186.0,355.1 198.0,352.3 210.0,349.1 222.0,345.5 234.0,341.6 246.0,337.3 258.0,332.6 270.0,327.5 282.0,322.2 294.0,316.4 306.0,310.4 318.0,304.1 330.0,297.4 342.0,290.5 354.0,283.3 366.0,275.8 378.0,268.1 390.0,260.2 402.0,252.2 414.0,243.9 426.0,235.6 438.0,227.1 450.0,218.7 462.0,210.2 474.0,201.8 486.0,193.6 498.0,185.5 510.0,177.7 522.0,170.2 534.0,163.2 546.0,156.6 558.0,150.5 570.0,145.1 582.0,140.3 594.0,136.2 606.0,133.0 618.0,130.5 630.0,128.8 642.0,128.0 654.0,128.1 666.0,129.0 678.0,130.7 690.0,133.2 702.0,136.4 714.0,140.3 726.0,144.8 738.0,149.9 750.0,155.3 762.0,161.2 774.0,167.3 786.0,173.7 798.0,180.1 810.0,186.6 822.0,193.0 834.0,199.3 846.0,205.5 858.0,211.4 870.0,217.0 882.0,222.2 894.0,227.2 906.0,231.7 918.0,235.8 930.0,239.6 942.0,242.9 954.0,245.7 966.0,248.2 978.0,250.2 990.0,251.9 1002.0,253.2 1014.0,254.1 1026.0,254.7 1038.0,254.9 1050.0,254.9"
+                    stroke-opacity="0.165"
+                  />
+                  <polyline
+                    points="-30.0,366.2 -18.0,369.6 -6.0,372.8 6.0,375.7 18.0,378.3 30.0,380.6 42.0,382.5 54.0,384.2 66.0,385.5 78.0,386.4 90.0,386.9 102.0,387.1 114.0,386.9 126.0,386.2 138.0,385.2 150.0,383.8 162.0,381.9 174.0,379.7 186.0,377.1 198.0,374.1 210.0,370.7 222.0,366.9 234.0,362.8 246.0,358.3 258.0,353.4 270.0,348.3 282.0,342.8 294.0,337.0 306.0,330.8 318.0,324.4 330.0,317.8 342.0,310.8 354.0,303.6 366.0,296.2 378.0,288.6 390.0,280.7 402.0,272.7 414.0,264.6 426.0,256.4 438.0,248.1 450.0,239.8 462.0,231.5 474.0,223.3 486.0,215.3 498.0,207.4 510.0,199.8 522.0,192.6 534.0,185.7 546.0,179.4 558.0,173.6 570.0,168.3 582.0,163.8 594.0,160.0 606.0,156.9 618.0,154.7 630.0,153.2 642.0,152.6 654.0,152.9 666.0,153.9 678.0,155.8 690.0,158.4 702.0,161.8 714.0,165.8 726.0,170.4 738.0,175.4 750.0,181.0 762.0,186.9 774.0,193.0 786.0,199.3 798.0,205.7 810.0,212.1 822.0,218.5 834.0,224.7 846.0,230.7 858.0,236.4 870.0,241.9 882.0,247.0 894.0,251.8 906.0,256.1 918.0,260.0 930.0,263.5 942.0,266.6 954.0,269.2 966.0,271.5 978.0,273.3 990.0,274.7 1002.0,275.7 1014.0,276.4 1026.0,276.8 1038.0,276.8 1050.0,276.6"
+                    stroke-opacity="0.190"
+                  />
+                  <polyline
+                    points="-30.0,391.6 -18.0,394.9 -6.0,397.9 6.0,400.7 18.0,403.1 30.0,405.2 42.0,407.0 54.0,408.5 66.0,409.6 78.0,410.3 90.0,410.6 102.0,410.5 114.0,410.0 126.0,409.2 138.0,407.9 150.0,406.2 162.0,404.2 174.0,401.7 186.0,398.9 198.0,395.6 210.0,392.1 222.0,388.1 234.0,383.8 246.0,379.2 258.0,374.2 270.0,368.9 282.0,363.3 294.0,357.4 306.0,351.2 318.0,344.8 330.0,338.1 342.0,331.2 354.0,324.0 366.0,316.6 378.0,309.0 390.0,301.3 402.0,293.4 414.0,285.4 426.0,277.3 438.0,269.2 450.0,261.0 462.0,253.0 474.0,245.0 486.0,237.1 498.0,229.5 510.0,222.1 522.0,215.1 534.0,208.5 546.0,202.4 558.0,196.8 570.0,191.8 582.0,187.5 594.0,183.9 606.0,181.1 618.0,179.0 630.0,177.8 642.0,177.4 654.0,177.8 666.0,179.0 678.0,181.0 690.0,183.8 702.0,187.2 714.0,191.3 726.0,195.9 738.0,201.1 750.0,206.6 762.0,212.5 774.0,218.6 786.0,224.9 798.0,231.2 810.0,237.6 822.0,243.8 834.0,249.9 846.0,255.8 858.0,261.4 870.0,266.7 882.0,271.6 894.0,276.2 906.0,280.3 918.0,284.0 930.0,287.3 942.0,290.2 954.0,292.6 966.0,294.6 978.0,296.1 990.0,297.3 1002.0,298.1 1014.0,298.6 1026.0,298.7 1038.0,298.6 1050.0,298.1"
+                    stroke-opacity="0.090"
+                  />
+                  <polyline
+                    points="-30.0,417.0 -18.0,420.1 -6.0,423.0 6.0,425.6 18.0,427.8 30.0,429.8 42.0,431.4 54.0,432.6 66.0,433.5 78.0,433.9 90.0,434.0 102.0,433.7 114.0,433.0 126.0,431.9 138.0,430.4 150.0,428.5 162.0,426.2 174.0,423.5 186.0,420.5 198.0,417.1 210.0,413.3 222.0,409.2 234.0,404.7 246.0,399.9 258.0,394.8 270.0,389.5 282.0,383.8 294.0,377.8 306.0,371.6 318.0,365.1 330.0,358.4 342.0,351.5 354.0,344.4 366.0,337.1 378.0,329.6 390.0,321.9 402.0,314.2 414.0,306.3 426.0,298.4 438.0,290.4 450.0,282.5 462.0,274.6 474.0,266.8 486.0,259.1 498.0,251.7 510.0,244.6 522.0,237.8 534.0,231.4 546.0,225.5 558.0,220.2 570.0,215.5 582.0,211.4 594.0,208.0 606.0,205.4 618.0,203.5 630.0,202.5 642.0,202.2 654.0,202.8 666.0,204.2 678.0,206.3 690.0,209.2 702.0,212.7 714.0,216.9 726.0,221.6 738.0,226.7 750.0,232.3 762.0,238.2 774.0,244.2 786.0,250.5 798.0,256.7 810.0,263.0 822.0,269.1 834.0,275.1 846.0,280.8 858.0,286.2 870.0,291.4 882.0,296.1 894.0,300.4 906.0,304.4 918.0,307.9 930.0,310.9 942.0,313.5 954.0,315.7 966.0,317.5 978.0,318.8 990.0,319.8 1002.0,320.3 1014.0,320.6 1026.0,320.5 1038.0,320.1 1050.0,319.5"
+                    stroke-opacity="0.115"
+                  />
+                  <polyline
+                    points="-30.0,442.2 -18.0,445.2 -6.0,447.9 6.0,450.3 18.0,452.4 30.0,454.1 42.0,455.5 54.0,456.5 66.0,457.2 78.0,457.4 90.0,457.3 102.0,456.7 114.0,455.8 126.0,454.5 138.0,452.7 150.0,450.6 162.0,448.1 174.0,445.2 186.0,442.0 198.0,438.4 210.0,434.4 222.0,430.1 234.0,425.5 246.0,420.6 258.0,415.4 270.0,409.9 282.0,404.2 294.0,398.2 306.0,392.0 318.0,385.5 330.0,378.8 342.0,371.9 354.0,364.8 366.0,357.6 378.0,350.2 390.0,342.7 402.0,335.0 414.0,327.3 426.0,319.6 438.0,311.8 450.0,304.0 462.0,296.3 474.0,288.7 486.0,281.3 498.0,274.1 510.0,267.2 522.0,260.7 534.0,254.6 546.0,248.9 558.0,243.8 570.0,239.3 582.0,235.4 594.0,232.2 606.0,229.8 618.0,228.2 630.0,227.3 642.0,227.2 654.0,227.9 666.0,229.4 678.0,231.7 690.0,234.6 702.0,238.3 714.0,242.5 726.0,247.2 738.0,252.4 750.0,257.9 762.0,263.8 774.0,269.8 786.0,276.0 798.0,282.1 810.0,288.3 822.0,294.3 834.0,300.1 846.0,305.7 858.0,310.9 870.0,315.9 882.0,320.4 894.0,324.5 906.0,328.3 918.0,331.5 930.0,334.3 942.0,336.7 954.0,338.7 966.0,340.2 978.0,341.3 990.0,342.0 1002.0,342.4 1014.0,342.4 1026.0,342.1 1038.0,341.5 1050.0,340.7"
+                    stroke-opacity="0.140"
+                  />
+                  <polyline
+                    points="-30.0,467.3 -18.0,470.1 -6.0,472.7 6.0,474.9 18.0,476.8 30.0,478.4 42.0,479.5 54.0,480.3 66.0,480.7 78.0,480.7 90.0,480.4 102.0,479.6 114.0,478.4 126.0,476.8 138.0,474.9 150.0,472.5 162.0,469.8 174.0,466.7 186.0,463.3 198.0,459.5 210.0,455.4 222.0,451.0 234.0,446.2 246.0,441.2 258.0,435.9 270.0,430.4 282.0,424.6 294.0,418.5 306.0,412.3 318.0,405.8 330.0,399.2 342.0,392.3 354.0,385.3 366.0,378.2 378.0,370.9 390.0,363.5 402.0,356.0 414.0,348.5 426.0,340.9 438.0,333.3 450.0,325.7 462.0,318.2 474.0,310.9 486.0,303.7 498.0,296.8 510.0,290.1 522.0,283.8 534.0,277.9 546.0,272.5 558.0,267.6 570.0,263.3 582.0,259.6 594.0,256.7 606.0,254.4 618.0,253.0 630.0,252.3 642.0,252.3 654.0,253.2 666.0,254.8 678.0,257.2 690.0,260.2 702.0,263.9 714.0,268.1 726.0,272.9 738.0,278.0 750.0,283.6 762.0,289.4 774.0,295.3 786.0,301.4 798.0,307.5 810.0,313.5 822.0,319.4 834.0,325.0 846.0,330.4 858.0,335.5 870.0,340.2 882.0,344.6 894.0,348.5 906.0,352.0 918.0,355.0 930.0,357.6 942.0,359.7 954.0,361.4 966.0,362.7 978.0,363.6 990.0,364.1 1002.0,364.2 1014.0,364.0 1026.0,363.6 1038.0,362.8 1050.0,361.8"
+                    stroke-opacity="0.165"
+                  />
+                  <polyline
+                    points="-30.0,492.3 -18.0,495.0 -6.0,497.4 6.0,499.4 18.0,501.1 30.0,502.4 42.0,503.4 54.0,503.9 66.0,504.1 78.0,503.9 90.0,503.3 102.0,502.2 114.0,500.8 126.0,499.0 138.0,496.8 150.0,494.3 162.0,491.4 174.0,488.1 186.0,484.5 198.0,480.5 210.0,476.3 222.0,471.7 234.0,466.9 246.0,461.7 258.0,456.4 270.0,450.8 282.0,444.9 294.0,438.9 306.0,432.6 318.0,426.2 330.0,419.6 342.0,412.8 354.0,405.9 366.0,398.9 378.0,391.7 390.0,384.5 402.0,377.1 414.0,369.8 426.0,362.4 438.0,355.0 450.0,347.6 462.0,340.3 474.0,333.2 486.0,326.3 498.0,319.5 510.0,313.1 522.0,307.0 534.0,301.4 546.0,296.2 558.0,291.5 570.0,287.4 582.0,284.0 594.0,281.2 606.0,279.2 618.0,277.9 630.0,277.3 642.0,277.6 654.0,278.5 666.0,280.3 678.0,282.7 690.0,285.8 702.0,289.5 714.0,293.8 726.0,298.5 738.0,303.7 750.0,309.2 762.0,314.9 774.0,320.8 786.0,326.8 798.0,332.7 810.0,338.6 822.0,344.3 834.0,349.8 846.0,355.0 858.0,359.9 870.0,364.4 882.0,368.5 894.0,372.2 906.0,375.5 918.0,378.3 930.0,380.6 942.0,382.5 954.0,384.0 966.0,385.1 978.0,385.7 990.0,386.0 1002.0,385.9 1014.0,385.5 1026.0,384.9 1038.0,383.9 1050.0,382.8"
+                    stroke-opacity="0.190"
+                  />
+                  <polyline
+                    points="-30.0,517.1 -18.0,519.7 -6.0,521.9 6.0,523.7 18.0,525.2 30.0,526.3 42.0,527.0 54.0,527.3 66.0,527.3 78.0,526.8 90.0,526.0 102.0,524.7 114.0,523.1 126.0,521.0 138.0,518.6 150.0,515.9 162.0,512.8 174.0,509.3 186.0,505.5 198.0,501.4 210.0,497.0 222.0,492.3 234.0,487.4 246.0,482.2 258.0,476.8 270.0,471.1 282.0,465.3 294.0,459.2 306.0,453.0 318.0,446.6 330.0,440.1 342.0,433.4 354.0,426.6 366.0,419.7 378.0,412.6 390.0,405.5 402.0,398.4 414.0,391.2 426.0,384.0 438.0,376.8 450.0,369.7 462.0,362.6 474.0,355.7 486.0,349.0 498.0,342.5 510.0,336.3 522.0,330.5 534.0,325.1 546.0,320.1 558.0,315.6 570.0,311.8 582.0,308.5 594.0,306.0 606.0,304.1 618.0,302.9 630.0,302.5 642.0,302.9 654.0,304.0 666.0,305.8 678.0,308.3 690.0,311.4 702.0,315.1 714.0,319.4 726.0,324.2 738.0,329.3 750.0,334.7 762.0,340.4 774.0,346.2 786.0,352.0 798.0,357.8 810.0,363.6 822.0,369.1 834.0,374.4 846.0,379.5 858.0,384.1 870.0,388.4 882.0,392.3 894.0,395.8 906.0,398.8 918.0,401.4 930.0,403.5 942.0,405.2 954.0,406.4 966.0,407.2 978.0,407.7 990.0,407.7 1002.0,407.5 1014.0,406.9 1026.0,406.0 1038.0,404.9 1050.0,403.6"
+                    stroke-opacity="0.090"
+                  />
+                  <polyline
+                    points="-30.0,541.9 -18.0,544.2 -6.0,546.2 6.0,547.8 18.0,549.1 30.0,550.0 42.0,550.5 54.0,550.6 66.0,550.3 78.0,549.6 90.0,548.5 102.0,547.0 114.0,545.1 126.0,542.9 138.0,540.3 150.0,537.3 162.0,534.0 174.0,530.4 186.0,526.5 198.0,522.2 210.0,517.7 222.0,512.9 234.0,507.9 246.0,502.6 258.0,497.2 270.0,491.5 282.0,485.6 294.0,479.6 306.0,473.4 318.0,467.1 330.0,460.6 342.0,454.0 354.0,447.3 366.0,440.6 378.0,433.7 390.0,426.8 402.0,419.8 414.0,412.8 426.0,405.8 438.0,398.8 450.0,391.9 462.0,385.1 474.0,378.4 486.0,371.9 498.0,365.7 510.0,359.7 522.0,354.1 534.0,348.9 546.0,344.2 558.0,339.9 570.0,336.3 582.0,333.2 594.0,330.8 606.0,329.1 618.0,328.1 630.0,327.8 642.0,328.3 654.0,329.5 666.0,331.3 678.0,333.9 690.0,337.1 702.0,340.8 714.0,345.1 726.0,349.8 738.0,354.9 750.0,360.2 762.0,365.8 774.0,371.5 786.0,377.2 798.0,382.9 810.0,388.4 822.0,393.8 834.0,398.9 846.0,403.7 858.0,408.2 870.0,412.3 882.0,416.0 894.0,419.2 906.0,422.0 918.0,424.3 930.0,426.2 942.0,427.6 954.0,428.6 966.0,429.2 978.0,429.4 990.0,429.3 1002.0,428.8 1014.0,428.1 1026.0,427.1 1038.0,425.8 1050.0,424.4"
+                    stroke-opacity="0.115"
+                  />
+                  <polyline
+                    points="-30.0,566.5 -18.0,568.6 -6.0,570.4 6.0,571.8 18.0,572.8 30.0,573.5 42.0,573.7 54.0,573.6 66.0,573.1 78.0,572.1 90.0,570.8 102.0,569.1 114.0,567.0 126.0,564.6 138.0,561.8 150.0,558.6 162.0,555.1 174.0,551.4 186.0,547.3 198.0,542.9 210.0,538.3 222.0,533.4 234.0,528.3 246.0,523.0 258.0,517.5 270.0,511.8 282.0,506.0 294.0,500.0 306.0,493.9 318.0,487.6 330.0,481.2 342.0,474.8 354.0,468.2 366.0,461.6 378.0,454.9 390.0,448.1 402.0,441.3 414.0,434.5 426.0,427.7 438.0,421.0 450.0,414.3 462.0,407.7 474.0,401.3 486.0,395.0 498.0,389.0 510.0,383.3 522.0,377.9 534.0,372.9 546.0,368.4 558.0,364.4 570.0,360.9 582.0,358.0 594.0,355.8 606.0,354.2 618.0,353.4 630.0,353.2 642.0,353.8 654.0,355.0 666.0,356.9 678.0,359.5 690.0,362.7 702.0,366.5 714.0,370.7 726.0,375.4 738.0,380.4 750.0,385.6 762.0,391.1 774.0,396.6 786.0,402.2 798.0,407.7 810.0,413.1 822.0,418.3 834.0,423.2 846.0,427.8 858.0,432.1 870.0,436.0 882.0,439.4 894.0,442.4 906.0,444.9 918.0,447.0 930.0,448.7 942.0,449.9 954.0,450.7 966.0,451.1 978.0,451.1 990.0,450.7 1002.0,450.1 1014.0,449.2 1026.0,448.0 1038.0,446.6 1050.0,445.0"
+                    stroke-opacity="0.140"
+                  />
+                  <polyline
+                    points="-30.0,590.9 -18.0,592.8 -6.0,594.4 6.0,595.6 18.0,596.4 30.0,596.8 42.0,596.8 54.0,596.5 66.0,595.7 78.0,594.5 90.0,593.0 102.0,591.1 114.0,588.8 126.0,586.1 138.0,583.1 150.0,579.8 162.0,576.1 174.0,572.2 186.0,568.0 198.0,563.5 210.0,558.8 222.0,553.8 234.0,548.7 246.0,543.4 258.0,537.8 270.0,532.2 282.0,526.4 294.0,520.4 306.0,514.4 318.0,508.2 330.0,501.9 342.0,495.6 354.0,489.2 366.0,482.7 378.0,476.2 390.0,469.6 402.0,463.0 414.0,456.4 426.0,449.9 438.0,443.3 450.0,436.9 462.0,430.5 474.0,424.3 486.0,418.3 498.0,412.6 510.0,407.1 522.0,401.9 534.0,397.1 546.0,392.8 558.0,389.0 570.0,385.7 582.0,383.0 594.0,380.9 606.0,379.5 618.0,378.7 630.0,378.7 642.0,379.3 654.0,380.6 666.0,382.6 678.0,385.2 690.0,388.4 702.0,392.1 714.0,396.3 726.0,400.9 738.0,405.8 750.0,411.0 762.0,416.3 774.0,421.7 786.0,427.1 798.0,432.5 810.0,437.7 822.0,442.7 834.0,447.4 846.0,451.8 858.0,455.8 870.0,459.4 882.0,462.7 894.0,465.4 906.0,467.7 918.0,469.6 930.0,471.0 942.0,472.0 954.0,472.5 966.0,472.7 978.0,472.5 990.0,472.0 1002.0,471.2 1014.0,470.1 1026.0,468.8 1038.0,467.3 1050.0,465.6"
+                    stroke-opacity="0.165"
+                  />
+                  <polyline
+                    points="-30.0,615.2 -18.0,616.9 -6.0,618.2 6.0,619.2 18.0,619.8 30.0,620.0 42.0,619.7 54.0,619.1 66.0,618.1 78.0,616.7 90.0,615.0 102.0,612.8 114.0,610.3 126.0,607.5 138.0,604.3 150.0,600.8 162.0,597.0 174.0,592.9 186.0,588.6 198.0,584.0 210.0,579.2 222.0,574.2 234.0,569.1 246.0,563.7 258.0,558.2 270.0,552.5 282.0,546.8 294.0,540.9 306.0,534.9 318.0,528.9 330.0,522.7 342.0,516.5 354.0,510.3 366.0,504.0 378.0,497.6 390.0,491.3 402.0,484.9 414.0,478.5 426.0,472.2 438.0,465.9 450.0,459.7 462.0,453.6 474.0,447.6 486.0,441.8 498.0,436.3 510.0,431.0 522.0,426.1 534.0,421.5 546.0,417.4 558.0,413.7 570.0,410.6 582.0,408.1 594.0,406.1 606.0,404.8 618.0,404.2 630.0,404.2 642.0,404.9 654.0,406.2 666.0,408.2 678.0,410.8 690.0,414.0 702.0,417.7 714.0,421.8 726.0,426.3 738.0,431.2 750.0,436.2 762.0,441.4 774.0,446.7 786.0,451.9 798.0,457.1 810.0,462.1 822.0,466.9 834.0,471.4 846.0,475.6 858.0,479.4 870.0,482.8 882.0,485.7 894.0,488.2 906.0,490.3 918.0,491.9 930.0,493.1 942.0,493.9 954.0,494.2 966.0,494.2 978.0,493.8 990.0,493.2 1002.0,492.2 1014.0,490.9 1026.0,489.5 1038.0,487.9 1050.0,486.1"
+                    stroke-opacity="0.190"
+                  />
+                  <polyline
+                    points="-30.0,639.3 -18.0,640.8 -6.0,641.9 6.0,642.6 18.0,643.0 30.0,642.9 42.0,642.5 54.0,641.6 66.0,640.4 78.0,638.8 90.0,636.8 102.0,634.4 114.0,631.7 126.0,628.7 138.0,625.4 150.0,621.7 162.0,617.8 174.0,613.6 186.0,609.2 198.0,604.5 210.0,599.6 222.0,594.6 234.0,589.4 246.0,584.0 258.0,578.6 270.0,572.9 282.0,567.2 294.0,561.4 306.0,555.6 318.0,549.6 330.0,543.6 342.0,537.6 354.0,531.5 366.0,525.4 378.0,519.2 390.0,513.1 402.0,506.9 414.0,500.8 426.0,494.7 438.0,488.6 450.0,482.6 462.0,476.8 474.0,471.0 486.0,465.5 498.0,460.2 510.0,455.1 522.0,450.4 534.0,446.0 546.0,442.1 558.0,438.6 570.0,435.6 582.0,433.2 594.0,431.4 606.0,430.2 618.0,429.7 630.0,429.8 642.0,430.5 654.0,431.9 666.0,433.9 678.0,436.5 690.0,439.6 702.0,443.2 714.0,447.3 726.0,451.7 738.0,456.4 750.0,461.3 762.0,466.4 774.0,471.5 786.0,476.6 798.0,481.5 810.0,486.3 822.0,490.9 834.0,495.2 846.0,499.1 858.0,502.7 870.0,505.9 882.0,508.6 894.0,510.9 906.0,512.7 918.0,514.1 930.0,515.1 942.0,515.6 954.0,515.8 966.0,515.6 978.0,515.0 990.0,514.2 1002.0,513.0 1014.0,511.7 1026.0,510.1 1038.0,508.4 1050.0,506.6"
+                    stroke-opacity="0.090"
+                  />
+                  <polyline
+                    points="-30.0,663.2 -18.0,664.5 -6.0,665.4 6.0,665.9 18.0,666.0 30.0,665.7 42.0,665.0 54.0,663.9 66.0,662.5 78.0,660.6 90.0,658.4 102.0,655.9 114.0,653.0 126.0,649.8 138.0,646.3 150.0,642.5 162.0,638.5 174.0,634.2 186.0,629.6 198.0,624.9 210.0,620.0 222.0,614.9 234.0,609.7 246.0,604.4 258.0,598.9 270.0,593.4 282.0,587.8 294.0,582.1 306.0,576.3 318.0,570.5 330.0,564.7 342.0,558.8 354.0,552.9 366.0,547.0 378.0,541.0 390.0,535.1 402.0,529.1 414.0,523.2 426.0,517.3 438.0,511.5 450.0,505.8 462.0,500.1 474.0,494.6 486.0,489.3 498.0,484.2 510.0,479.4 522.0,474.9 534.0,470.7 546.0,466.9 558.0,463.6 570.0,460.8 582.0,458.5 594.0,456.8 606.0,455.7 618.0,455.2 630.0,455.4 642.0,456.2 654.0,457.5 666.0,459.5 678.0,462.1 690.0,465.2 702.0,468.7 714.0,472.7 726.0,477.0 738.0,481.6 750.0,486.4 762.0,491.3 774.0,496.2 786.0,501.1 798.0,505.8 810.0,510.4 822.0,514.8 834.0,518.8 846.0,522.5 858.0,525.9 870.0,528.8 882.0,531.3 894.0,533.4 906.0,535.0 918.0,536.1 930.0,536.9 942.0,537.2 954.0,537.2 966.0,536.8 978.0,536.1 990.0,535.1 1002.0,533.8 1014.0,532.3 1026.0,530.6 1038.0,528.8 1050.0,527.0"
+                    stroke-opacity="0.115"
+                  />
+                  <polyline
+                    points="-30.0,687.0 -18.0,688.0 -6.0,688.7 6.0,688.9 18.0,688.8 30.0,688.3 42.0,687.3 54.0,686.0 66.0,684.4 78.0,682.3 90.0,679.9 102.0,677.2 114.0,674.1 126.0,670.8 138.0,667.1 150.0,663.2 162.0,659.1 174.0,654.7 186.0,650.1 198.0,645.3 210.0,640.4 222.0,635.3 234.0,630.1 246.0,624.8 258.0,619.4 270.0,613.9 282.0,608.4 294.0,602.8 306.0,597.2 318.0,591.5 330.0,585.8 342.0,580.1 354.0,574.4 366.0,568.7 378.0,563.0 390.0,557.2 402.0,551.5 414.0,545.9 426.0,540.2 438.0,534.6 450.0,529.1 462.0,523.7 474.0,518.4 486.0,513.3 498.0,508.5 510.0,503.8 522.0,499.5 534.0,495.5 546.0,491.9 558.0,488.7 570.0,486.1 582.0,483.9 594.0,482.3 606.0,481.3 618.0,480.8 630.0,481.0 642.0,481.8 654.0,483.2 666.0,485.2 678.0,487.7 690.0,490.7 702.0,494.2 714.0,498.0 726.0,502.2 738.0,506.7 750.0,511.3 762.0,516.0 774.0,520.7 786.0,525.4 798.0,530.0 810.0,534.3 822.0,538.5 834.0,542.3 846.0,545.8 858.0,548.9 870.0,551.5 882.0,553.8 894.0,555.6 906.0,557.0 918.0,558.0 930.0,558.5 942.0,558.7 954.0,558.4 966.0,557.9 978.0,557.0 990.0,555.8 1002.0,554.5 1014.0,552.9 1026.0,551.1 1038.0,549.3 1050.0,547.3"
+                    stroke-opacity="0.140"
+                  />
+                  <polyline
+                    points="-30.0,710.5 -18.0,711.3 -6.0,711.8 6.0,711.8 18.0,711.4 30.0,710.7 42.0,709.5 54.0,708.0 66.0,706.1 78.0,703.9 90.0,701.3 102.0,698.4 114.0,695.1 126.0,691.6 138.0,687.9 150.0,683.8 162.0,679.6 174.0,675.1 186.0,670.5 198.0,665.7 210.0,660.7 222.0,655.6 234.0,650.5 246.0,645.2 258.0,639.9 270.0,634.5 282.0,629.1 294.0,623.6 306.0,618.1 318.0,612.6 330.0,607.1 342.0,601.6 354.0,596.1 366.0,590.6 378.0,585.1 390.0,579.6 402.0,574.1 414.0,568.7 426.0,563.3 438.0,557.9 450.0,552.6 462.0,547.5 474.0,542.4 486.0,537.5 498.0,532.9 510.0,528.4 522.0,524.3 534.0,520.4 546.0,517.0 558.0,514.0 570.0,511.4 582.0,509.4 594.0,507.8 606.0,506.9 618.0,506.5 630.0,506.7 642.0,507.5 654.0,508.8 666.0,510.8 678.0,513.2 690.0,516.1 702.0,519.5 714.0,523.3 726.0,527.3 738.0,531.6 750.0,536.0 762.0,540.6 774.0,545.1 786.0,549.6 798.0,553.9 810.0,558.1 822.0,562.0 834.0,565.6 846.0,568.8 858.0,571.7 870.0,574.1 882.0,576.1 894.0,577.7 906.0,578.9 918.0,579.7 930.0,580.0 942.0,580.0 954.0,579.6 966.0,578.8 978.0,577.8 990.0,576.5 1002.0,575.0 1014.0,573.4 1026.0,571.5 1038.0,569.6 1050.0,567.7"
+                    stroke-opacity="0.165"
+                  />
+                  <polyline
+                    points="-30.0,733.9 -18.0,734.5 -6.0,734.7 6.0,734.5 18.0,733.9 30.0,732.9 42.0,731.5 54.0,729.8 66.0,727.7 78.0,725.3 90.0,722.5 102.0,719.4 114.0,716.0 126.0,712.4 138.0,708.5 150.0,704.4 162.0,700.0 174.0,695.5 186.0,690.8 198.0,686.0 210.0,681.1 222.0,676.0 234.0,670.9 246.0,665.7 258.0,660.4 270.0,655.2 282.0,649.9 294.0,644.6 306.0,639.2 318.0,633.9 330.0,628.6 342.0,623.3 354.0,618.0 366.0,612.7 378.0,607.4 390.0,602.1 402.0,596.9 414.0,591.7 426.0,586.5 438.0,581.4 450.0,576.3 462.0,571.4 474.0,566.6 486.0,561.9 498.0,557.4 510.0,553.2 522.0,549.2 534.0,545.5 546.0,542.2 558.0,539.3 570.0,536.8 582.0,534.9 594.0,533.4 606.0,532.5 618.0,532.1 630.0,532.3 642.0,533.1 654.0,534.4 666.0,536.3 678.0,538.7 690.0,541.5 702.0,544.8 714.0,548.4 726.0,552.3 738.0,556.4 750.0,560.6 762.0,565.0 774.0,569.3 786.0,573.6 798.0,577.7 810.0,581.6 822.0,585.3 834.0,588.6 846.0,591.6 858.0,594.3 870.0,596.5 882.0,598.3 894.0,599.7 906.0,600.6 918.0,601.2 930.0,601.3 942.0,601.1 954.0,600.5 966.0,599.7 978.0,598.5 990.0,597.1 1002.0,595.5 1014.0,593.8 1026.0,591.9 1038.0,590.0 1050.0,588.0"
+                    stroke-opacity="0.190"
+                  />
+                </g>
+                <path
+                  class="research-route"
+                  d="M240 370Q290 235 505 270T780 175"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-dasharray="4 7"
+                />
+              </svg>
+            </div>
+            <div class="interest-tabs" role="tablist" aria-label="관심 분야">
+              <button
+                class="interest-tab"
+                id="tab-perception"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-controls="interest-detail"
+                tabindex="0"
+                data-interest="perception"
+              >
+                <svg aria-hidden="true" class="icon"><use href="#i-scan" /></svg
+                >Perception<span class="map-stem"></span>
+              </button>
+              <button
+                class="interest-tab"
+                id="tab-learning"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="interest-detail"
+                tabindex="-1"
+                data-interest="learning"
+              >
+                <svg aria-hidden="true" class="icon">
+                  <use href="#i-network" /></svg
+                >Learning<span class="map-stem"></span>
+              </button>
+              <button
+                class="interest-tab"
+                id="tab-control"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="interest-detail"
+                tabindex="-1"
+                data-interest="control"
+              >
+                <svg aria-hidden="true" class="icon">
+                  <use href="#i-control" /></svg
+                >Control<span class="map-stem"></span>
+              </button>
+            </div>
+            <div
+              class="interest-detail"
+              id="interest-detail"
+              role="tabpanel"
+              aria-labelledby="tab-perception"
+              tabindex="0"
+            >
+              <span class="detail-icon"
+                ><svg aria-hidden="true" class="icon" id="interest-icon">
+                  <use href="#i-scan" /></svg
+              ></span>
+              <div>
+                <p class="eyebrow" id="interest-kicker">PERCEPTION / 3D 인지</p>
+                <h3 id="interest-title">세상을 로봇의 좌표로.</h3>
+                <p id="interest-description">
+                  RGB-D와 영상에서 얻은 정보를 로봇이 이해할 수 있는 공간 정보로
+                  연결합니다.
+                </p>
+                <div class="tag-row" id="interest-tags">
+                  <span>RGB-D</span><span>OpenCV</span><span>TF2</span>
+                </div>
+              </div>
+            </div>
+            <div class="map-caption">
+              <span>관측 → 학습 → 제어</span
+              ><span class="map-coordinate">ROBOTICS / KTJ</span>
+            </div>
+          </section>
+
+          <aside class="profile-panel panel" aria-labelledby="profile-title">
+            <div class="panel-top">
+              <span class="eyebrow">A LITTLE ABOUT ME</span
+              ><svg aria-hidden="true" class="icon">
+                <use href="#i-person" />
+              </svg>
+            </div>
+            <div class="profile-identity">
+              <span class="avatar" aria-hidden="true">권</span>
+              <div>
+                <h2 id="profile-title">권택주</h2>
+                <p>Kwon Taek Ju</p>
+              </div>
+            </div>
+            <p class="profile-description">
+              강화학습 기반 제어, 3D 인지, 로봇 시스템을 연결합니다.
+              시뮬레이션에서 학습한 동작을 로봇이 이해하고 실행할 수 있는
+              소프트웨어로 만드는 데 관심이 있습니다.
+            </p>
+            <div class="profile-school">
+              <span class="detail-icon"
+                ><svg aria-hidden="true" class="icon"><use href="#i-cap" /></svg
+              ></span>
+              <div><strong>충북대학교</strong><span>지능로봇공학과</span></div>
+            </div>
+            <div class="profile-interests">
+              <span>Robot learning</span><span>3D perception</span
+              ><span>ROS 2</span>
+            </div>
+            <a class="button button-primary" href="#contact"
+              ><svg aria-hidden="true" class="icon"><use href="#i-mail" /></svg
+              >이야기 나누기<svg aria-hidden="true" class="icon">
+                <use href="#i-arrow" /></svg
+            ></a>
+          </aside>
+        </div>
+
+        <div class="summary-grid" aria-label="한눈에 보기">
+          <a class="summary-tile" href="#about"
+            ><span class="summary-icon"
+              ><svg aria-hidden="true" class="icon"><use href="#i-cap" /></svg
+            ></span>
+            <div>
+              <span class="tile-label">Education</span
+              ><strong>지능로봇공학과</strong
+              ><span class="tile-note">충북대학교 · 학부 교육과정</span>
+            </div>
+            <svg aria-hidden="true" class="icon"><use href="#i-arrow" /></svg
+          ></a>
+          <a class="summary-tile" href="#about"
+            ><span class="summary-icon"
+              ><svg aria-hidden="true" class="icon"><use href="#i-users" /></svg
+            ></span>
+            <div>
+              <span class="tile-label">Community</span><strong>더블클릭</strong
+              ><span class="tile-note">창업 동아리 · 4년 활동 · 회장 3년</span>
+            </div>
+            <svg aria-hidden="true" class="icon"><use href="#i-arrow" /></svg
+          ></a>
+          <a class="summary-tile" href="#research"
+            ><span class="summary-icon"
+              ><svg aria-hidden="true" class="icon"><use href="#i-book" /></svg
+            ></span>
+            <div>
+              <span class="tile-label">Publication</span
+              ><strong>ICROS <span class="light-number">2026</span></strong
+              ><span class="tile-note">3차원 인지 · 모바일 매니퓰레이터</span>
+            </div>
+            <svg aria-hidden="true" class="icon"><use href="#i-arrow" /></svg
+          ></a>
+        </div>
+      </section>
+
+      <section id="about" class="content-section" aria-labelledby="about-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / BACKGROUND</p>
+            <h2 id="about-title">배우고, 함께 만드는 일.</h2>
+          </div>
+          <p>로봇을 공부하고, 사람들과 아이디어를 나눕니다.</p>
+        </div>
+        <div class="background-grid">
+          <article class="panel background-card">
+            <div class="panel-top">
+              <span class="pill">Education</span
+              ><svg aria-hidden="true" class="icon"><use href="#i-cap" /></svg>
+            </div>
+            <p class="card-overline">충북대학교</p>
+            <h3>지능로봇공학과</h3>
+            <p>
+              로봇의 학습과 인지, 제어를 연결하는 데 관심을 두고 공부합니다.
+            </p>
+            <div class="card-bottom">
+              <span class="status-dot"></span>학부 교육과정
+            </div>
+          </article>
+          <article class="panel background-card">
+            <div class="panel-top">
+              <span class="pill">Community</span
+              ><svg aria-hidden="true" class="icon">
+                <use href="#i-users" />
+              </svg>
+            </div>
+            <p class="card-overline">창업 동아리</p>
+            <h3>더블클릭</h3>
+            <div class="club-stats">
+              <div>
+                <strong>4<span>년</span></strong
+                ><span>함께한 시간</span>
+              </div>
+              <div>
+                <strong>3<span>년</span></strong
+                ><span>회장 활동</span>
+              </div>
+            </div>
+            <div class="card-bottom">아이디어를 나누고 함께 성장한 시간.</div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="research"
+        class="content-section"
+        aria-labelledby="research-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">03 / PUBLICATION</p>
+            <h2 id="research-title">연구를 기록합니다.</h2>
+          </div>
+          <span class="pill">ICROS 2026</span>
+        </div>
+        <article class="panel publication-card">
+          <div class="paper-art" aria-hidden="true">
+            <svg aria-hidden="true" class="icon"><use href="#i-book" /></svg
+            ><span>ICROS</span><strong>2026</strong>
+            <div class="paper-orbit"></div>
+          </div>
+          <div class="paper-content">
+            <div class="paper-meta">
+              <span class="pill">Conference paper</span
+              ><span>권택주 · 박태형</span>
+            </div>
+            <h3>3차원 인식 기반 모바일 매니퓰레이터 및 자율 이동 시스템</h3>
+            <p class="paper-summary">
+              RGB-D 3차원 인지, CSRT 추적, IBVS 접근 보정을 통합하고 ROS Domain
+              Bridge로 리더·팔로워를 연결한 ROS 2 기반 모바일 매니퓰레이터
+              시스템입니다.
+            </p>
+            <details class="paper-details">
+              <summary>
+                실험 결과와 한계 읽기<span aria-hidden="true">+</span>
+              </summary>
+              <div>
+                <p>
+                  Gazebo 20회 반복 실험에서 평균 파지 정확도 91.68%, 평균 추종
+                  간격 0.495 m를 기록했습니다. 모든 실험이 상태 로그의 DONE에
+                  도달했지만 팔로워 데크 안착 성공률은 0%로, 물리적 전달과 안착
+                  보정이 후속 과제입니다.
+                </p>
+                <p class="source-note">논문 본문 기반 요약 · 시뮬레이션 실험</p>
+              </div>
+            </details>
+            <a
+              class="text-link"
+              href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12952272"
+              target="_blank"
+              rel="noopener noreferrer"
+              >DBpia에서 논문 보기<svg aria-hidden="true" class="icon">
+                <use href="#i-arrow" /></svg
+            ></a>
+          </div>
+        </article>
+      </section>
+
+      <section
+        id="toolkit"
+        class="content-section"
+        aria-labelledby="toolkit-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">04 / TOOLKIT</p>
+            <h2 id="toolkit-title">생각을 동작으로 만드는 도구.</h2>
+          </div>
+          <p>학습부터 인지, 제어, 로봇 인터페이스까지.</p>
+        </div>
+        <div class="toolkit-grid">
+          <article class="panel toolkit-card">
+            <svg aria-hidden="true" class="icon"><use href="#i-code" /></svg>
+            <h3>Development</h3>
+            <p>C / C++ · Python · Linux<br />Git · Docker</p>
+            <div class="tool-icons">
+              <img
+                src="./assets/icons/cpp.svg"
+                width="28"
+                height="28"
+                alt="C++"
+              /><img
+                src="./assets/icons/python.svg"
+                width="28"
+                height="28"
+                alt="Python"
+              /><img
+                src="./assets/icons/docker.svg"
+                width="28"
+                height="28"
+                alt="Docker"
+              />
+            </div>
+          </article>
+          <article class="panel toolkit-card">
+            <svg aria-hidden="true" class="icon"><use href="#i-network" /></svg>
+            <h3>Robot learning</h3>
+            <p>PyTorch · PPO<br />Stable-Baselines3 · JAX / Brax</p>
+            <div class="tool-icons">
+              <img
+                src="./assets/icons/pytorch.svg"
+                width="28"
+                height="28"
+                alt="PyTorch"
+              />
+            </div>
+          </article>
+          <article class="panel toolkit-card">
+            <svg aria-hidden="true" class="icon"><use href="#i-scan" /></svg>
+            <h3>Control &amp; perception</h3>
+            <p>ROS 2 · ros2_control · TF2<br />OpenCV · RGB-D</p>
+            <div class="tool-icons">
+              <img
+                src="./assets/icons/ros.svg"
+                width="28"
+                height="28"
+                alt="ROS 2"
+              /><img
+                src="./assets/icons/opencv.svg"
+                width="28"
+                height="28"
+                alt="OpenCV"
+              />
+            </div>
+          </article>
+          <article class="panel toolkit-card">
+            <svg aria-hidden="true" class="icon"><use href="#i-control" /></svg>
+            <h3>Simulation &amp; hardware</h3>
+            <p>Isaac Sim / Gym · MuJoCo / MJX · Gazebo</p>
+            <div class="hardware-tags">
+              <span>Jetson</span><span>Raspberry Pi</span><span>Arduino</span
+              ><span>Dynamixel</span><span>CAN / UWB</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="contact"
+        class="contact-panel"
+        aria-labelledby="contact-title"
+      >
+        <div>
+          <p class="eyebrow">05 / GET IN TOUCH</p>
+          <h2 id="contact-title">함께 이야기해요<span>.</span></h2>
+          <p>로봇, 연구, 새로운 아이디어에 관한 이야기를 기다립니다.</p>
+        </div>
+        <div class="contact-actions">
+          <a
+            class="button button-primary email-link"
+            href="mailto:cbnuai@chungbuk.ac.kr"
+            >cbnuai@chungbuk.ac.kr<svg aria-hidden="true" class="icon">
+              <use href="#i-arrow" /></svg></a
+          ><button
+            class="icon-button"
+            id="copy-email"
+            type="button"
+            aria-label="이메일 주소 복사"
+            title="이메일 주소 복사"
+          >
+            <svg aria-hidden="true" class="icon"><use href="#i-copy" /></svg>
+          </button>
+          <p id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+      <footer class="site-footer">
+        <span><strong>KTJ.</strong>권택주 · Kwon Taek Ju</span
+        ><span>Robotics, learning &amp; control</span
+        ><a href="#top">Back to top ↑</a>
+      </footer>
+    </main>
   </body>
 </html>

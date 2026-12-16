@@ -1,0 +1,87 @@
+/* Color tokens adapted from hasdfa/pinea-ui-kit, MIT. See assets/licenses/pinea-ui-MIT.txt. */
+:root,
+[data-palette="frost"] {
+  color-scheme: dark;
+  --bg: #0e171f;
+  --surface: #16212a;
+  --raised: #27343c;
+  --tile: #333e47;
+  --track: #2b3741;
+  --text: #eaf1f5;
+  --muted: #8c99a3;
+  --accent: #9de0fb;
+  --accent-ink: var(--accent);
+  --accent-deep: #5fafdf;
+  --on-accent: #0f2a3a;
+  --line: #ffffff14;
+  --glass: #ffffff12;
+  --glass-border: #ffffff2e;
+}
+[data-palette="fairway"] {
+  color-scheme: dark;
+  --bg: #0c1a0d;
+  --surface: #142416;
+  --raised: #1e3020;
+  --tile: #26392a;
+  --track: #26392a;
+  --text: #eef5e6;
+  --muted: #93a68f;
+  --accent: #c7ed48;
+  --accent-ink: var(--accent);
+  --accent-deep: #7fb83a;
+  --on-accent: #16240a;
+  --line: #ffffff14;
+  --glass: #ffffff10;
+  --glass-border: #ffffff2a;
+}
+[data-palette="canopy"] {
+  color-scheme: dark;
+  --bg: #0a120b;
+  --surface: #121c13;
+  --raised: #1b281c;
+  --tile: #233224;
+  --track: #233224;
+  --text: #eef3ea;
+  --muted: #90a08c;
+  --accent: #c9ef4a;
+  --accent-ink: var(--accent);
+  --accent-deep: #4fae5e;
+  --on-accent: #16240a;
+  --line: #ffffff14;
+  --glass: #ffffff10;
+  --glass-border: #ffffff2a;
+}
+[data-palette="ember"] {
+  color-scheme: dark;
+  --bg: #17120d;
+  --surface: #221a12;
+  --raised: #2e2419;
+  --tile: #3a2e21;
+  --track: #3a2e21;
+  --text: #f6ebdd;
+  --muted: #b09b83;
+  --accent: #f2b25c;
+  --accent-ink: var(--accent);
+  --accent-deep: #d9823b;
+  --on-accent: #2a1806;
+  --line: #ffffff14;
+  --glass: #ffffff10;
+  --glass-border: #ffffff2a;
+}
+[data-palette="sand"] {
+  color-scheme: light;
+  --bg: #f4ece0;
+  --surface: #fbf6ef;
+  --raised: #f1e7d9;
+  --tile: #e7dac8;
+  --track: #e4d6c2;
+  --text: #2a2016;
+  --muted: #6f604e;
+  --accent: #e9a24a;
+  --accent-ink: color-mix(in srgb, var(--accent-deep) 78%, var(--text));
+  --accent-deep: #b8692a;
+  --on-accent: #2a1806;
+  --line: #2a20161a;
+  --glass: #ffffffb3;
+  --glass-border: #ffffffe6;
+}
